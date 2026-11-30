@@ -1,6 +1,6 @@
 {
- "catalogVersion": "2026.48",
- "generatedAt": "2026-11-23T11:49:36.129Z",
+ "catalogVersion": "2026.49",
+ "generatedAt": "2026-11-30T12:57:19.673Z",
  "added": [],
  "removed": [],
  "sources": [
@@ -17,12 +17,12 @@
   {
    "id": "community-scripts",
    "status": "ok",
-   "records": 701
+   "records": 724
   },
   {
    "id": "blender",
    "status": "ok",
-   "records": 1319
+   "records": 1322
   },
   {
    "id": "dockerhub",

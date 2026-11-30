@@ -74,6 +74,12 @@
    "samples": 7
   },
   {
+   "name": "AMD EPYC 9655P 96-Core Processor",
+   "normalized": "amd epyc 9655p",
+   "score": 4029.2,
+   "samples": 5
+  },
+  {
    "name": "Intel Xeon 6985P-C",
    "normalized": "intel xeon 6985p-c",
    "score": 3921.4,
@@ -340,8 +346,8 @@
   {
    "name": "Apple M5 Ultra",
    "normalized": "apple m5 ultra",
-   "score": 1551.6,
-   "samples": 25
+   "score": 1549.1,
+   "samples": 26
   },
   {
    "name": "AMD Ryzen Threadripper PRO 3995WX 64-Cores",
@@ -394,8 +400,8 @@
   {
    "name": "AMD Ryzen Threadripper PRO 9965WX 24-Cores",
    "normalized": "amd ryzen threadripper pro 9965wx 24-cores",
-   "score": 1354.3,
-   "samples": 39
+   "score": 1357.7,
+   "samples": 48
   },
   {
    "name": "Intel Xeon 6731P",
@@ -412,8 +418,8 @@
   {
    "name": "AMD Ryzen Threadripper 9960X 24-Cores",
    "normalized": "amd ryzen threadripper 9960x 24-cores",
-   "score": 1290.3,
-   "samples": 35
+   "score": 1296.6,
+   "samples": 36
   },
   {
    "name": "Intel Xeon Gold 6342 CPU @ 2.80GHz",
@@ -434,16 +440,16 @@
    "samples": 13
   },
   {
-   "name": "AMD Ryzen Threadripper PRO 5975WX 32-Cores",
-   "normalized": "amd ryzen threadripper pro 5975wx 32-cores",
-   "score": 1123.2,
-   "samples": 102
-  },
-  {
    "name": "Intel Xeon Gold 6242R CPU @ 3.10GHz",
    "normalized": "intel xeon gold 6242r",
    "score": 1122,
    "samples": 21
+  },
+  {
+   "name": "AMD Ryzen Threadripper PRO 5975WX 32-Cores",
+   "normalized": "amd ryzen threadripper pro 5975wx 32-cores",
+   "score": 1121.6,
+   "samples": 104
   },
   {
    "name": "AMD Ryzen Threadripper 7960X 24-Cores",
@@ -514,14 +520,8 @@
   {
    "name": "AMD Ryzen Threadripper 3970X 32-Core Processor",
    "normalized": "amd ryzen threadripper 3970x",
-   "score": 1025,
-   "samples": 341
-  },
-  {
-   "name": "AMD Ryzen Threadripper PRO 3975WX 32-Cores",
-   "normalized": "amd ryzen threadripper pro 3975wx 32-cores",
-   "score": 1014.6,
-   "samples": 70
+   "score": 1024.7,
+   "samples": 342
   },
   {
    "name": "Intel Xeon Gold 6326 CPU @ 2.90GHz",
@@ -540,6 +540,12 @@
    "normalized": "intel xeon gold 6530",
    "score": 1010.8,
    "samples": 7
+  },
+  {
+   "name": "AMD Ryzen Threadripper PRO 3975WX 32-Cores",
+   "normalized": "amd ryzen threadripper pro 3975wx 32-cores",
+   "score": 1010.2,
+   "samples": 73
   },
   {
    "name": "Intel Xeon CPU E5-2699A v4 @ 2.40GHz",
@@ -574,8 +580,8 @@
   {
    "name": "AMD Ryzen 9 9950X3D 16-Core Processor",
    "normalized": "amd ryzen 9 9950x3d",
-   "score": 930.2,
-   "samples": 2665
+   "score": 931,
+   "samples": 2682
   },
   {
    "name": "AMD EPYC 7453 28-Core Processor",
@@ -622,14 +628,14 @@
   {
    "name": "AMD Ryzen 9 9950X 16-Core Processor",
    "normalized": "amd ryzen 9 9950x",
-   "score": 878.5,
-   "samples": 2271
+   "score": 878.6,
+   "samples": 2282
   },
   {
    "name": "Intel Core Ultra 7 270K Plus",
    "normalized": "intel core ultra 7 270k plus",
    "score": 874.4,
-   "samples": 290
+   "samples": 294
   },
   {
    "name": "AMD Ryzen Threadripper PRO 7955WX 16-Cores",
@@ -650,16 +656,16 @@
    "samples": 8
   },
   {
+   "name": "Apple M5 Max",
+   "normalized": "apple m5 max",
+   "score": 833,
+   "samples": 252
+  },
+  {
    "name": "Intel Xeon Silver 4314 CPU @ 2.40GHz",
    "normalized": "intel xeon silver 4314",
    "score": 832.8,
    "samples": 9
-  },
-  {
-   "name": "Apple M5 Max",
-   "normalized": "apple m5 max",
-   "score": 830.5,
-   "samples": 244
   },
   {
    "name": "AMD EPYC 9135 16-Core Processor",
@@ -670,8 +676,8 @@
   {
    "name": "AMD Ryzen 9 7950X 16-Core Processor",
    "normalized": "amd ryzen 9 7950x",
-   "score": 826.9,
-   "samples": 5614
+   "score": 826.8,
+   "samples": 5617
   },
   {
    "name": "AMD Ryzen Threadripper 3960X 24-Core Processor",
@@ -682,8 +688,8 @@
   {
    "name": "Intel Core Ultra 9 285K",
    "normalized": "intel core ultra 9 285k",
-   "score": 825.4,
-   "samples": 781
+   "score": 825.5,
+   "samples": 784
   },
   {
    "name": "Intel Xeon CPU E5-2699 v4 @ 2.20GHz",
@@ -754,8 +760,8 @@
   {
    "name": "Apple M5 Pro",
    "normalized": "apple m5 pro",
-   "score": 772.7,
-   "samples": 203
+   "score": 773.3,
+   "samples": 206
   },
   {
    "name": "Apple M2 Ultra",
@@ -764,16 +770,16 @@
    "samples": 117
   },
   {
-   "name": "AMD Ryzen 9 9955HX3D 16-Core Processor",
-   "normalized": "amd ryzen 9 9955hx3d",
-   "score": 766.9,
-   "samples": 119
-  },
-  {
    "name": "Intel Core Ultra 9 290HX Plus",
    "normalized": "intel core ultra 9 290hx plus",
-   "score": 763.5,
-   "samples": 41
+   "score": 766.5,
+   "samples": 42
+  },
+  {
+   "name": "AMD Ryzen 9 9955HX3D 16-Core Processor",
+   "normalized": "amd ryzen 9 9955hx3d",
+   "score": 766.1,
+   "samples": 121
   },
   {
    "name": "AMD EPYC 7452 32-Core Processor",
@@ -808,8 +814,8 @@
   {
    "name": "Intel Core i9-14900KF",
    "normalized": "intel core i9-14900kf",
-   "score": 746.8,
-   "samples": 866
+   "score": 746.9,
+   "samples": 870
   },
   {
    "name": "AMD EPYC Processor",
@@ -821,7 +827,7 @@
    "name": "Intel Core i9-14900K",
    "normalized": "intel core i9-14900k",
    "score": 741.2,
-   "samples": 2098
+   "samples": 2105
   },
   {
    "name": "Intel Core Ultra 9 285HX",
@@ -862,8 +868,8 @@
   {
    "name": "AMD Ryzen 9 9900X3D 12-Core Processor",
    "normalized": "amd ryzen 9 9900x3d",
-   "score": 702,
-   "samples": 78
+   "score": 702.6,
+   "samples": 79
   },
   {
    "name": "Intel Xeon Gold 6138 CPU @ 2.00GHz",
@@ -874,8 +880,8 @@
   {
    "name": "Intel Core Ultra 9 275HX",
    "normalized": "intel core ultra 9 275hx",
-   "score": 696.7,
-   "samples": 522
+   "score": 694.9,
+   "samples": 529
   },
   {
    "name": "AMD Ryzen Threadripper 2990WX 32-Core Processor",
@@ -886,14 +892,14 @@
   {
    "name": "Intel Core Ultra 7 265KF",
    "normalized": "intel core ultra 7 265kf",
-   "score": 689.4,
-   "samples": 176
+   "score": 692.9,
+   "samples": 192
   },
   {
    "name": "Intel Xeon CPU E5-2698 v4 @ 2.20GHz",
    "normalized": "intel xeon e5-2698 v4",
-   "score": 688.1,
-   "samples": 27
+   "score": 692.5,
+   "samples": 28
   },
   {
    "name": "Intel Core Ultra 7 265K",
@@ -908,16 +914,16 @@
    "samples": 342
   },
   {
-   "name": "AMD Ryzen 9 7945HX3D with Radeon Graphics",
-   "normalized": "amd ryzen 9 7945hx3d",
-   "score": 684.2,
-   "samples": 26
-  },
-  {
    "name": "Intel Xeon Gold 6226R CPU @ 2.90GHz",
    "normalized": "intel xeon gold 6226r",
    "score": 684.2,
    "samples": 8
+  },
+  {
+   "name": "AMD Ryzen 9 7945HX3D with Radeon Graphics",
+   "normalized": "amd ryzen 9 7945hx3d",
+   "score": 681.4,
+   "samples": 27
   },
   {
    "name": "AMD Ryzen 9 9900X 12-Core Processor",
@@ -934,8 +940,8 @@
   {
    "name": "AMD Ryzen 9 8940HX with Radeon Graphics",
    "normalized": "amd ryzen 9 8940hx",
-   "score": 668.5,
-   "samples": 80
+   "score": 667.8,
+   "samples": 83
   },
   {
    "name": "AMD Ryzen 9 7940HX with Radeon Graphics",
@@ -956,16 +962,10 @@
    "samples": 104
   },
   {
-   "name": "Intel Core Ultra 5 250K Plus",
-   "normalized": "intel core ultra 5 250k plus",
-   "score": 652,
-   "samples": 88
-  },
-  {
    "name": "Intel Core i7-14700K",
    "normalized": "intel core i7-14700k",
-   "score": 649.7,
-   "samples": 848
+   "score": 649.5,
+   "samples": 849
   },
   {
    "name": "Intel Core Ultra 5 250KF Plus",
@@ -978,6 +978,12 @@
    "normalized": "intel xeon w7-2475x",
    "score": 647.8,
    "samples": 5
+  },
+  {
+   "name": "Intel Core Ultra 5 250K Plus",
+   "normalized": "intel core ultra 5 250k plus",
+   "score": 647.6,
+   "samples": 90
   },
   {
    "name": "Intel(R) Xeon(R) W-3265M CPU @ 2.70GHz",
@@ -995,7 +1001,7 @@
    "name": "Intel Core i7-14700KF",
    "normalized": "intel core i7-14700kf",
    "score": 642.9,
-   "samples": 1131
+   "samples": 1134
   },
   {
    "name": "AMD EPYC 9115 16-Core Processor",
@@ -1012,8 +1018,8 @@
   {
    "name": "Apple M1 Ultra",
    "normalized": "apple m1 ultra",
-   "score": 627.5,
-   "samples": 189
+   "score": 627.4,
+   "samples": 191
   },
   {
    "name": "Intel Xeon Silver 4410T",
@@ -1079,7 +1085,7 @@
    "name": "AMD Ryzen 9 5950X 16-Core Processor",
    "normalized": "amd ryzen 9 5950x",
    "score": 597,
-   "samples": 6390
+   "samples": 6402
   },
   {
    "name": "Intel Core Ultra 7 265HX",
@@ -1090,8 +1096,8 @@
   {
    "name": "13th Gen Intel Core i7-13700K",
    "normalized": "intel core i7-13700k",
-   "score": 591.6,
-   "samples": 1807
+   "score": 591.2,
+   "samples": 1818
   },
   {
    "name": "AMD Ryzen Threadripper PRO 5955WX 16-Cores",
@@ -1103,7 +1109,7 @@
    "name": "AMD Ryzen 9 7900X 12-Core Processor",
    "normalized": "amd ryzen 9 7900x",
    "score": 589.7,
-   "samples": 2376
+   "samples": 2380
   },
   {
    "name": "Intel Xeon w5-3435X",
@@ -1150,8 +1156,8 @@
   {
    "name": "AMD Ryzen 9 7900X3D 12-Core Processor",
    "normalized": "amd ryzen 9 7900x3d",
-   "score": 573.6,
-   "samples": 427
+   "score": 573.5,
+   "samples": 428
   },
   {
    "name": "Intel Xeon Gold 5218 CPU @ 2.30GHz",
@@ -1168,20 +1174,20 @@
   {
    "name": "12th Gen Intel Core i9-12900KS",
    "normalized": "intel core i9-12900ks",
-   "score": 568.8,
-   "samples": 213
+   "score": 568.4,
+   "samples": 214
+  },
+  {
+   "name": "NVIDIA RTX Spark N1X (6144-core GPU, 20-core CPU)",
+   "normalized": "nvidia rtx spark n1x (6144-core gpu, 20-core )",
+   "score": 562.1,
+   "samples": 30
   },
   {
    "name": "13th Gen Intel Core i9-13900",
    "normalized": "intel core i9-13900",
    "score": 561.8,
    "samples": 88
-  },
-  {
-   "name": "NVIDIA RTX Spark N1X (6144-core GPU, 20-core CPU)",
-   "normalized": "nvidia rtx spark n1x (6144-core gpu, 20-core )",
-   "score": 561.4,
-   "samples": 27
   },
   {
    "name": "Intel Xeon Silver 4216 CPU @ 2.10GHz",
@@ -1210,8 +1216,8 @@
   {
    "name": "12th Gen Intel Core i9-12900K",
    "normalized": "intel core i9-12900k",
-   "score": 557.1,
-   "samples": 1510
+   "score": 556.9,
+   "samples": 1512
   },
   {
    "name": "12th Gen Intel Core i9-12900KF",
@@ -1252,14 +1258,14 @@
   {
    "name": "Intel Core Ultra 7 265F",
    "normalized": "intel core ultra 7 265f",
-   "score": 539.7,
-   "samples": 22
+   "score": 539.9,
+   "samples": 23
   },
   {
    "name": "AMD Ryzen 9 5900XT 16-Core Processor",
    "normalized": "amd ryzen 9 5900xt",
    "score": 537.2,
-   "samples": 260
+   "samples": 262
   },
   {
    "name": "Intel Xeon Gold 6246R CPU @ 3.40GHz",
@@ -1288,8 +1294,8 @@
   {
    "name": "AMD Ryzen 7 9850X3D 8-Core Processor",
    "normalized": "amd ryzen 7 9850x3d",
-   "score": 530.8,
-   "samples": 147
+   "score": 529.8,
+   "samples": 149
   },
   {
    "name": "Apple M4 Pro",
@@ -1396,20 +1402,20 @@
   {
    "name": "AMD Ryzen 7 9800X3D 8-Core Processor",
    "normalized": "amd ryzen 7 9800x3d",
-   "score": 477.1,
-   "samples": 2887
+   "score": 477.2,
+   "samples": 2903
+  },
+  {
+   "name": "13th Gen Intel Core i7-13700F",
+   "normalized": "intel core i7-13700f",
+   "score": 476.3,
+   "samples": 220
   },
   {
    "name": "Intel Xeon Gold 5416S",
    "normalized": "intel xeon gold 5416s",
    "score": 475.8,
    "samples": 5
-  },
-  {
-   "name": "13th Gen Intel Core i7-13700F",
-   "normalized": "intel core i7-13700f",
-   "score": 475.2,
-   "samples": 219
   },
   {
    "name": "Snapdragon(R) X2 Elite - X2E88100 - Qualcomm Oryon(TM) CPU",
@@ -1420,8 +1426,8 @@
   {
    "name": "Apple M6",
    "normalized": "apple m6",
-   "score": 474.8,
-   "samples": 39
+   "score": 473.9,
+   "samples": 41
   },
   {
    "name": "Intel Core i7-14700HX",
@@ -1438,8 +1444,8 @@
   {
    "name": "Intel Core Ultra 5 245KF",
    "normalized": "intel core ultra 5 245kf",
-   "score": 466.9,
-   "samples": 17
+   "score": 467.3,
+   "samples": 18
   },
   {
    "name": "12th Gen Intel Core i9-12900",
@@ -1450,8 +1456,8 @@
   {
    "name": "AMD Ryzen 9 5900X 12-Core Processor",
    "normalized": "amd ryzen 9 5900x",
-   "score": 463.9,
-   "samples": 5236
+   "score": 463.8,
+   "samples": 5240
   },
   {
    "name": "12th Gen Intel Core i7-12700K",
@@ -1490,16 +1496,16 @@
    "samples": 868
   },
   {
-   "name": "13th Gen Intel Core i5-13600K",
-   "normalized": "intel core i5-13600k",
-   "score": 454.8,
-   "samples": 979
-  },
-  {
    "name": "Intel Xeon w5-2455X",
    "normalized": "intel xeon w5-2455x",
    "score": 454.8,
    "samples": 17
+  },
+  {
+   "name": "13th Gen Intel Core i5-13600K",
+   "normalized": "intel core i5-13600k",
+   "score": 454.5,
+   "samples": 980
   },
   {
    "name": "Intel(R) Core(TM) i9-9980XE CPU @ 3.00GHz",
@@ -1511,7 +1517,7 @@
    "name": "Intel Core i5-14600KF",
    "normalized": "intel core i5-14600kf",
    "score": 451,
-   "samples": 382
+   "samples": 383
   },
   {
    "name": "Intel(R) Xeon(R) W-2191B CPU @ 2.30GHz",
@@ -1540,8 +1546,8 @@
   {
    "name": "Intel Core i5-14600K",
    "normalized": "intel core i5-14600k",
-   "score": 441.7,
-   "samples": 393
+   "score": 441.9,
+   "samples": 396
   },
   {
    "name": "13th Gen Intel Core i7-13700T",
@@ -1618,8 +1624,8 @@
   {
    "name": "AMD Ryzen 7 9700X 8-Core Processor",
    "normalized": "amd ryzen 7 9700x",
-   "score": 433.3,
-   "samples": 1212
+   "score": 433.1,
+   "samples": 1220
   },
   {
    "name": "AMD Ryzen Threadripper 2950X 16-Core Processor",
@@ -1708,8 +1714,8 @@
   {
    "name": "AMD Ryzen 9 3900X 12-Core Processor",
    "normalized": "amd ryzen 9 3900x",
-   "score": 412.9,
-   "samples": 1501
+   "score": 412.8,
+   "samples": 1507
   },
   {
    "name": "AMD Ryzen 7 7700X 8-Core Processor",
@@ -1726,8 +1732,8 @@
   {
    "name": "Intel Core i7-14650HX",
    "normalized": "intel core i7-14650hx",
-   "score": 411.3,
-   "samples": 211
+   "score": 411.5,
+   "samples": 212
   },
   {
    "name": "Intel Xeon CPU E5-2650 v4 @ 2.20GHz",
@@ -1775,7 +1781,7 @@
    "name": "12th Gen Intel Core i7-12700",
    "normalized": "intel core i7-12700",
    "score": 402.8,
-   "samples": 453
+   "samples": 454
   },
   {
    "name": "Intel Xeon CPU E5-2697A v4 @ 2.60GHz",
@@ -1846,8 +1852,8 @@
   {
    "name": "Intel Core Ultra 9 386H",
    "normalized": "intel core ultra 9 386h",
-   "score": 389.1,
-   "samples": 47
+   "score": 388.8,
+   "samples": 48
   },
   {
    "name": "Intel Xeon CPU E5-2686 v4 @ 2.30GHz",
@@ -1859,19 +1865,13 @@
    "name": "Apple M2 Max",
    "normalized": "apple m2 max",
    "score": 388.1,
-   "samples": 436
+   "samples": 437
   },
   {
    "name": "Intel Core i9-7940X CPU @ 3.10GHz",
    "normalized": "intel core i9-7940x",
    "score": 388.1,
    "samples": 41
-  },
-  {
-   "name": "Intel Xeon CPU E5-2699 v3 @ 2.30GHz",
-   "normalized": "intel xeon e5-2699 v3",
-   "score": 388.1,
-   "samples": 144
   },
   {
    "name": "AMD Ryzen AI 9 H 365 w/ Radeon 880M",
@@ -1884,6 +1884,12 @@
    "normalized": "intel core i7-12800hx",
    "score": 387.1,
    "samples": 51
+  },
+  {
+   "name": "Intel Xeon CPU E5-2699 v3 @ 2.30GHz",
+   "normalized": "intel xeon e5-2699 v3",
+   "score": 386.9,
+   "samples": 146
   },
   {
    "name": "Intel Xeon CPU E5-2696 v3 @ 2.30GHz",
@@ -1900,8 +1906,8 @@
   {
    "name": "13th Gen Intel Core i7-13700HX",
    "normalized": "intel core i7-13700hx",
-   "score": 386,
-   "samples": 323
+   "score": 385.9,
+   "samples": 324
   },
   {
    "name": "Snapdragon(R) X Elite - X1E80100 - Qualcomm(R) Oryon(TM) CPU",
@@ -1912,8 +1918,8 @@
   {
    "name": "AMD Ryzen 7 7800X3D 8-Core Processor",
    "normalized": "amd ryzen 7 7800x3d",
-   "score": 384.9,
-   "samples": 3067
+   "score": 385.1,
+   "samples": 3084
   },
   {
    "name": "13th Gen Intel Core i5-13500",
@@ -1925,7 +1931,7 @@
    "name": "AMD Ryzen 7 7700 8-Core Processor",
    "normalized": "amd ryzen 7 7700",
    "score": 381,
-   "samples": 753
+   "samples": 755
   },
   {
    "name": "Intel Core i9-10940X CPU @ 3.30GHz",
@@ -1942,8 +1948,8 @@
   {
    "name": "Intel Core Ultra X7 358H",
    "normalized": "intel core ultra x7 358h",
-   "score": 371.2,
-   "samples": 68
+   "score": 370.5,
+   "samples": 69
   },
   {
    "name": "AMD Ryzen 7 8700G",
@@ -1976,16 +1982,16 @@
    "samples": 23
   },
   {
+   "name": "Apple M5",
+   "normalized": "apple m5",
+   "score": 364.5,
+   "samples": 222
+  },
+  {
    "name": "Intel Core 9 270H",
    "normalized": "intel core 9 270h",
    "score": 364.1,
    "samples": 6
-  },
-  {
-   "name": "Apple M5",
-   "normalized": "apple m5",
-   "score": 363.9,
-   "samples": 213
   },
   {
    "name": "Intel Xeon W-2275 CPU @ 3.30GHz",
@@ -2020,8 +2026,8 @@
   {
    "name": "12th Gen Intel Core i5-12600K",
    "normalized": "intel core i5-12600k",
-   "score": 354.4,
-   "samples": 849
+   "score": 354.5,
+   "samples": 850
   },
   {
    "name": "Intel Xeon w5-2445",
@@ -2045,7 +2051,7 @@
    "name": "Intel Core Ultra 7 356H",
    "normalized": "intel core ultra 7 356h",
    "score": 349.4,
-   "samples": 15
+   "samples": 17
   },
   {
    "name": "AMD Ryzen 7 7745HX with Radeon Graphics",
@@ -2056,14 +2062,14 @@
   {
    "name": "Intel Core Ultra 9 285H",
    "normalized": "intel core ultra 9 285h",
-   "score": 347.5,
-   "samples": 121
+   "score": 347.8,
+   "samples": 122
   },
   {
    "name": "13th Gen Intel Core i7-13650HX",
    "normalized": "intel core i7-13650hx",
-   "score": 346.9,
-   "samples": 352
+   "score": 347.2,
+   "samples": 353
   },
   {
    "name": "Intel Xeon CPU E5-2690 v4 @ 2.60GHz",
@@ -2078,16 +2084,16 @@
    "samples": 22
   },
   {
+   "name": "AMD Ryzen 5 9600X 6-Core Processor",
+   "normalized": "amd ryzen 5 9600x",
+   "score": 342.3,
+   "samples": 728
+  },
+  {
    "name": "Intel Core i9-10900K CPU @ 3.70GHz",
    "normalized": "intel core i9-10900k",
    "score": 342.2,
    "samples": 448
-  },
-  {
-   "name": "AMD Ryzen 5 9600X 6-Core Processor",
-   "normalized": "amd ryzen 5 9600x",
-   "score": 341.9,
-   "samples": 724
   },
   {
    "name": "Apple M3 Pro",
@@ -2104,8 +2110,8 @@
   {
    "name": "Apple M4",
    "normalized": "apple m4",
-   "score": 339.8,
-   "samples": 774
+   "score": 339.7,
+   "samples": 776
   },
   {
    "name": "12th Gen Intel Core i5-12600KF",
@@ -2158,8 +2164,8 @@
   {
    "name": "AMD Ryzen 7 8700F 8-Core Processor",
    "normalized": "amd ryzen 7 8700f",
-   "score": 331.1,
-   "samples": 70
+   "score": 330.9,
+   "samples": 71
   },
   {
    "name": "Intel Xeon CPU E5-2695 v2 @ 2.40GHz",
@@ -2174,10 +2180,10 @@
    "samples": 258
   },
   {
-   "name": "AMD Ryzen Threadripper 2920X 12-Core Processor",
-   "normalized": "amd ryzen threadripper 2920x",
-   "score": 328.5,
-   "samples": 48
+   "name": "AMD Ryzen 5 7600X3D 6-Core Processor",
+   "normalized": "amd ryzen 5 7600x3d",
+   "score": 328.7,
+   "samples": 98
   },
   {
    "name": "AMD Ryzen 7 260 w/ Radeon 780M Graphics",
@@ -2192,10 +2198,16 @@
    "samples": 97
   },
   {
-   "name": "AMD Ryzen 5 7600X3D 6-Core Processor",
-   "normalized": "amd ryzen 5 7600x3d",
-   "score": 328.2,
-   "samples": 96
+   "name": "AMD Ryzen AI 9 365",
+   "normalized": "amd ryzen ai 9 365",
+   "score": 328.1,
+   "samples": 23
+  },
+  {
+   "name": "AMD Ryzen Threadripper 2920X 12-Core Processor",
+   "normalized": "amd ryzen threadripper 2920x",
+   "score": 327.9,
+   "samples": 49
   },
   {
    "name": "Intel Core Ultra 5 225",
@@ -2206,20 +2218,14 @@
   {
    "name": "AMD Ryzen 7 H 255",
    "normalized": "amd ryzen 7 h 255",
-   "score": 326.5,
-   "samples": 6
+   "score": 326.8,
+   "samples": 7
   },
   {
    "name": "Intel Xeon Silver 4310 CPU @ 2.10GHz",
    "normalized": "intel xeon silver 4310",
    "score": 325.4,
    "samples": 12
-  },
-  {
-   "name": "AMD Ryzen AI 9 365",
-   "normalized": "amd ryzen ai 9 365",
-   "score": 323.9,
-   "samples": 22
   },
   {
    "name": "Intel Core i9-9900X CPU @ 3.50GHz",
@@ -2240,6 +2246,12 @@
    "samples": 18
   },
   {
+   "name": "Intel Core Ultra 5 225F",
+   "normalized": "intel core ultra 5 225f",
+   "score": 321.1,
+   "samples": 30
+  },
+  {
    "name": "AMD Ryzen 9 8945H w/ Radeon 780M Graphics",
    "normalized": "amd ryzen 9 8945h w/ radeon 780m graphics",
    "score": 320.7,
@@ -2250,12 +2262,6 @@
    "normalized": "intel core ultra 7 255h",
    "score": 320.4,
    "samples": 66
-  },
-  {
-   "name": "Intel Core Ultra 5 225F",
-   "normalized": "intel core ultra 5 225f",
-   "score": 319.4,
-   "samples": 29
   },
   {
    "name": "11th Gen Intel Core i9-11980HK @ 2.60GHz",
@@ -2294,16 +2300,22 @@
    "samples": 5
   },
   {
-   "name": "11th Gen Intel Core i9-11900K @ 3.50GHz",
-   "normalized": "intel core i9-11900k",
-   "score": 314.9,
-   "samples": 430
-  },
-  {
    "name": "Intel Core i7-14700T",
    "normalized": "intel core i7-14700t",
    "score": 314.8,
    "samples": 5
+  },
+  {
+   "name": "11th Gen Intel Core i9-11900K @ 3.50GHz",
+   "normalized": "intel core i9-11900k",
+   "score": 314.4,
+   "samples": 434
+  },
+  {
+   "name": "Intel Xeon w5-3423",
+   "normalized": "intel xeon w5-3423",
+   "score": 314.1,
+   "samples": 8
   },
   {
    "name": "Intel Core Ultra 7 265H",
@@ -2333,7 +2345,7 @@
    "name": "AMD Ryzen 7 5800XT 8-Core Processor",
    "normalized": "amd ryzen 7 5800xt",
    "score": 312.7,
-   "samples": 271
+   "samples": 272
   },
   {
    "name": "AMD Ryzen 9 PRO 7940HS w/ Radeon 780M Graphics",
@@ -2351,7 +2363,7 @@
    "name": "AMD Ryzen 7 5800X 8-Core Processor",
    "normalized": "amd ryzen 7 5800x",
    "score": 312.1,
-   "samples": 3518
+   "samples": 3520
   },
   {
    "name": "Intel(R) Xeon(R) W-3235 CPU @ 3.30GHz",
@@ -2411,7 +2423,7 @@
    "name": "AMD Ryzen 7 5800X3D 8-Core Processor",
    "normalized": "amd ryzen 7 5800x3d",
    "score": 308.6,
-   "samples": 1506
+   "samples": 1508
   },
   {
    "name": "AMD Ryzen 7 7840H w/ Radeon 780M Graphics",
@@ -2450,6 +2462,12 @@
    "samples": 11
   },
   {
+   "name": "AMD Ryzen 9 8945HS",
+   "normalized": "amd ryzen 9 8945hs",
+   "score": 306.5,
+   "samples": 11
+  },
+  {
    "name": "AMD Ryzen 9 7940HS",
    "normalized": "amd ryzen 9 7940hs",
    "score": 306.3,
@@ -2460,18 +2478,6 @@
    "normalized": "intel core i9-13900hk",
    "score": 306.3,
    "samples": 18
-  },
-  {
-   "name": "12th Gen Intel Core i7-12700H",
-   "normalized": "intel core i7-12700h",
-   "score": 305.8,
-   "samples": 1126
-  },
-  {
-   "name": "AMD Ryzen 9 8945HS",
-   "normalized": "amd ryzen 9 8945hs",
-   "score": 305.7,
-   "samples": 10
   },
   {
    "name": "13th Gen Intel Core i5-13490F",
@@ -2486,10 +2492,16 @@
    "samples": 53
   },
   {
+   "name": "12th Gen Intel Core i7-12700H",
+   "normalized": "intel core i7-12700h",
+   "score": 305.3,
+   "samples": 1128
+  },
+  {
    "name": "13th Gen Intel Core i9-13900H",
    "normalized": "intel core i9-13900h",
-   "score": 304.1,
-   "samples": 633
+   "score": 304.3,
+   "samples": 634
   },
   {
    "name": "AMD Ryzen 7 8845H w/ Radeon 780M Graphics",
@@ -2524,8 +2536,8 @@
   {
    "name": "AMD Ryzen 7 5700X 8-Core Processor",
    "normalized": "amd ryzen 7 5700x",
-   "score": 300.1,
-   "samples": 2900
+   "score": 300.2,
+   "samples": 2914
   },
   {
    "name": "Intel(R) Xeon(R) W-2150B CPU @ 3.00GHz",
@@ -2560,8 +2572,8 @@
   {
    "name": "AMD Ryzen 5 7600X 6-Core Processor",
    "normalized": "amd ryzen 5 7600x",
-   "score": 298.7,
-   "samples": 1292
+   "score": 298.8,
+   "samples": 1294
   },
   {
    "name": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
@@ -2620,8 +2632,8 @@
   {
    "name": "Apple M1 Pro",
    "normalized": "apple m1 pro",
-   "score": 293.7,
-   "samples": 1082
+   "score": 293.6,
+   "samples": 1084
   },
   {
    "name": "13th Gen Intel Core i5-13400F",
@@ -2672,22 +2684,22 @@
    "samples": 56
   },
   {
-   "name": "Intel Core i5-14400F",
-   "normalized": "intel core i5-14400f",
-   "score": 289.6,
-   "samples": 159
-  },
-  {
    "name": "AMD Ryzen 7 5700G with Radeon Graphics",
    "normalized": "amd ryzen 7 5700g",
    "score": 289.4,
-   "samples": 882
+   "samples": 883
+  },
+  {
+   "name": "Intel Core i5-14400F",
+   "normalized": "intel core i5-14400f",
+   "score": 289.4,
+   "samples": 160
   },
   {
    "name": "13th Gen Intel Core i5-13450HX",
    "normalized": "intel core i5-13450hx",
-   "score": 289.2,
-   "samples": 284
+   "score": 289.3,
+   "samples": 285
   },
   {
    "name": "AMD EPYC 7R13 Processor",
@@ -2726,6 +2738,12 @@
    "samples": 324
   },
   {
+   "name": "Intel Xeon CPU E5-2682 v4 @ 2.50GHz",
+   "normalized": "intel xeon e5-2682 v4",
+   "score": 284.3,
+   "samples": 5
+  },
+  {
    "name": "AMD Ryzen 7 5800 8-Core Processor",
    "normalized": "amd ryzen 7 5800",
    "score": 283.8,
@@ -2759,7 +2777,7 @@
    "name": "AMD Ryzen 5 7500F 6-Core Processor",
    "normalized": "amd ryzen 5 7500f",
    "score": 281.1,
-   "samples": 579
+   "samples": 582
   },
   {
    "name": "Snapdragon(R) X Plus - X1P42100 - Qualcomm(R) Oryon(TM) CPU",
@@ -2858,12 +2876,6 @@
    "samples": 9
   },
   {
-   "name": "13th Gen Intel Core i7-1370P",
-   "normalized": "intel core i7-1370p",
-   "score": 270.5,
-   "samples": 10
-  },
-  {
    "name": "AMD Ryzen 9 5980HX with Radeon Graphics",
    "normalized": "amd ryzen 9 5980hx",
    "score": 270,
@@ -2873,13 +2885,19 @@
    "name": "AMD Ryzen 7 5700X3D 8-Core Processor",
    "normalized": "amd ryzen 7 5700x3d",
    "score": 269.7,
-   "samples": 601
+   "samples": 602
   },
   {
    "name": "13th Gen Intel Core i5-13600H",
    "normalized": "intel core i5-13600h",
    "score": 269.3,
    "samples": 7
+  },
+  {
+   "name": "13th Gen Intel Core i7-1370P",
+   "normalized": "intel core i7-1370p",
+   "score": 269.1,
+   "samples": 11
   },
   {
    "name": "AMD Ryzen 7 7840U w/ Radeon 780M Graphics",
@@ -2908,20 +2926,14 @@
   {
    "name": "AMD Ryzen 7 3700X 8-Core Processor",
    "normalized": "amd ryzen 7 3700x",
-   "score": 267.4,
-   "samples": 1602
+   "score": 267.3,
+   "samples": 1606
   },
   {
    "name": "AMD Ryzen 7 5700",
    "normalized": "amd ryzen 7 5700",
-   "score": 267.3,
-   "samples": 74
-  },
-  {
-   "name": "Intel Xeon w5-3423",
-   "normalized": "intel xeon w5-3423",
-   "score": 266.3,
-   "samples": 6
+   "score": 267,
+   "samples": 75
   },
   {
    "name": "Intel Core i9-9900KF CPU @ 3.60GHz",
@@ -2950,20 +2962,20 @@
   {
    "name": "Intel Core i9-9900K CPU @ 3.60GHz",
    "normalized": "intel core i9-9900k",
-   "score": 263.5,
-   "samples": 1041
+   "score": 263.6,
+   "samples": 1042
+  },
+  {
+   "name": "13th Gen Intel Core i7-13620H",
+   "normalized": "intel core i7-13620h",
+   "score": 261.8,
+   "samples": 421
   },
   {
    "name": "Intel Core i7-10700K CPU @ 3.80GHz",
    "normalized": "intel core i7-10700k",
    "score": 261.6,
    "samples": 430
-  },
-  {
-   "name": "13th Gen Intel Core i7-13620H",
-   "normalized": "intel core i7-13620h",
-   "score": 261.6,
-   "samples": 419
   },
   {
    "name": "Intel Xeon CPU E5-2673 v3 @ 2.40GHz",
@@ -3004,8 +3016,8 @@
   {
    "name": "AMD Ryzen 7 6800H with Radeon Graphics",
    "normalized": "amd ryzen 7 6800h",
-   "score": 256.7,
-   "samples": 304
+   "score": 256.5,
+   "samples": 306
   },
   {
    "name": "AMD Ryzen 7 6800HS with Radeon Graphics",
@@ -3118,20 +3130,26 @@
   {
    "name": "AMD Ryzen Z1 Extreme",
    "normalized": "amd ryzen z1 extreme",
-   "score": 249.1,
-   "samples": 127
+   "score": 248.9,
+   "samples": 128
   },
   {
    "name": "AMD Ryzen 7 7735HS with Radeon Graphics",
    "normalized": "amd ryzen 7 7735hs",
-   "score": 248.7,
-   "samples": 282
+   "score": 248.6,
+   "samples": 283
   },
   {
    "name": "Genuine Intel CPU @ 2.20GHz",
    "normalized": "genuine intel",
    "score": 248,
    "samples": 9
+  },
+  {
+   "name": "Intel Core Ultra 7 155H",
+   "normalized": "intel core ultra 7 155h",
+   "score": 247.6,
+   "samples": 367
   },
   {
    "name": "AMD Ryzen 7 8840U w/ Radeon 780M Graphics",
@@ -3146,28 +3164,22 @@
    "samples": 5
   },
   {
-   "name": "Intel Core Ultra 7 155H",
-   "normalized": "intel core ultra 7 155h",
-   "score": 247.2,
-   "samples": 364
-  },
-  {
    "name": "AMD Ryzen 5 8600G w/ Radeon 760M Graphics",
    "normalized": "amd ryzen 5 8600g w/ radeon 760m graphics",
    "score": 247,
    "samples": 115
   },
   {
-   "name": "11th Gen Intel Core i7-11700 @ 2.50GHz",
-   "normalized": "intel core i7-11700",
-   "score": 246.3,
-   "samples": 132
-  },
-  {
    "name": "Intel Xeon Gold 6226 CPU @ 2.70GHz",
    "normalized": "intel xeon gold 6226",
    "score": 246.3,
    "samples": 19
+  },
+  {
+   "name": "11th Gen Intel Core i7-11700 @ 2.50GHz",
+   "normalized": "intel core i7-11700",
+   "score": 246.2,
+   "samples": 133
   },
   {
    "name": "12th Gen Intel Core i5-12400",
@@ -3198,12 +3210,6 @@
    "normalized": "amd ryzen 7 pro 8840u w/ radeon 780m graphics",
    "score": 244.1,
    "samples": 9
-  },
-  {
-   "name": "AMD Ryzen 7 170 with Radeon Graphics",
-   "normalized": "amd ryzen 7 170",
-   "score": 243.5,
-   "samples": 5
   },
   {
    "name": "Intel Core i7-9800X CPU @ 3.80GHz",
@@ -3260,6 +3266,12 @@
    "samples": 28
   },
   {
+   "name": "AMD Ryzen 7 170 with Radeon Graphics",
+   "normalized": "amd ryzen 7 170",
+   "score": 237.1,
+   "samples": 6
+  },
+  {
    "name": "Intel Xeon CPU E5-2630 v4 @ 2.20GHz",
    "normalized": "intel xeon e5-2630 v4",
    "score": 236.8,
@@ -3269,7 +3281,7 @@
    "name": "AMD Ryzen 7 5800H with Radeon Graphics",
    "normalized": "amd ryzen 7 5800h",
    "score": 236.6,
-   "samples": 959
+   "samples": 960
   },
   {
    "name": "Intel(R) Xeon(R) W-2140B CPU @ 3.20GHz",
@@ -3293,7 +3305,7 @@
    "name": "Intel Core i7-7820X CPU @ 3.60GHz",
    "normalized": "intel core i7-7820x",
    "score": 233.2,
-   "samples": 117
+   "samples": 118
   },
   {
    "name": "Intel Xeon CPU E5-2666 v3 @ 2.90GHz",
@@ -3305,7 +3317,7 @@
    "name": "12th Gen Intel Core i5-12400F",
    "normalized": "intel core i5-12400f",
    "score": 231.8,
-   "samples": 978
+   "samples": 979
   },
   {
    "name": "Intel Core i5-14450HX",
@@ -3370,8 +3382,14 @@
   {
    "name": "AMD Ryzen 5 5600X 6-Core Processor",
    "normalized": "amd ryzen 5 5600x",
-   "score": 226.7,
-   "samples": 3069
+   "score": 226.8,
+   "samples": 3074
+  },
+  {
+   "name": "AMD Ryzen 7 PRO 6850U with Radeon Graphics",
+   "normalized": "amd ryzen 7 pro 6850u",
+   "score": 226.6,
+   "samples": 63
   },
   {
    "name": "Intel Core i9-9900 CPU @ 3.10GHz",
@@ -3382,8 +3400,8 @@
   {
    "name": "11th Gen Intel Core i7-11800H @ 2.30GHz",
    "normalized": "intel core i7-11800h",
-   "score": 226.4,
-   "samples": 925
+   "score": 226.5,
+   "samples": 926
   },
   {
    "name": "AMD Ryzen 5 8500G w/ Radeon 740M Graphics",
@@ -3392,16 +3410,16 @@
    "samples": 62
   },
   {
-   "name": "AMD Ryzen 7 PRO 6850U with Radeon Graphics",
-   "normalized": "amd ryzen 7 pro 6850u",
-   "score": 225.1,
-   "samples": 61
-  },
-  {
    "name": "AMD Ryzen 7 2700X Eight-Core Processor",
    "normalized": "amd ryzen 7 2700x eight-core",
    "score": 224.3,
    "samples": 591
+  },
+  {
+   "name": "Intel Xeon W-2145 CPU @ 3.70GHz",
+   "normalized": "intel xeon w-2145",
+   "score": 223.8,
+   "samples": 19
   },
   {
    "name": "AMD Ryzen 5 8645HS w/ Radeon 760M Graphics",
@@ -3490,14 +3508,8 @@
   {
    "name": "Intel Core i7-10700 CPU @ 2.90GHz",
    "normalized": "intel core i7-10700",
-   "score": 220.6,
-   "samples": 291
-  },
-  {
-   "name": "Intel Xeon W-2145 CPU @ 3.70GHz",
-   "normalized": "intel xeon w-2145",
-   "score": 219.9,
-   "samples": 18
+   "score": 220.3,
+   "samples": 292
   },
   {
    "name": "AMD Ryzen 5 8640HS w/ Radeon 760M Graphics",
@@ -3509,7 +3521,7 @@
    "name": "AMD Ryzen 5 5600 6-Core Processor",
    "normalized": "amd ryzen 5 5600",
    "score": 218,
-   "samples": 1182
+   "samples": 1183
   },
   {
    "name": "Intel Xeon W-2245 CPU @ 3.90GHz",
@@ -3539,7 +3551,7 @@
    "name": "Apple M2",
    "normalized": "apple m2",
    "score": 216.6,
-   "samples": 854
+   "samples": 855
   },
   {
    "name": "11th Gen Intel Core i9-11900H @ 2.50GHz",
@@ -3604,14 +3616,14 @@
   {
    "name": "11th Gen Intel Core i7-11850H @ 2.50GHz",
    "normalized": "intel core i7-11850h",
-   "score": 214.2,
-   "samples": 128
+   "score": 213.8,
+   "samples": 129
   },
   {
    "name": "AMD Ryzen 5 5600G with Radeon Graphics",
    "normalized": "amd ryzen 5 5600g",
-   "score": 213.5,
-   "samples": 1347
+   "score": 213.3,
+   "samples": 1350
   },
   {
    "name": "AMD Ryzen 5 5600XT 6-Core Processor",
@@ -3712,8 +3724,8 @@
   {
    "name": "AMD Ryzen 5 5500",
    "normalized": "amd ryzen 5 5500",
-   "score": 205.9,
-   "samples": 848
+   "score": 205.8,
+   "samples": 849
   },
   {
    "name": "Intel(R) Core(TM) i9-9980HK CPU @ 2.40GHz",
@@ -3734,22 +3746,22 @@
    "samples": 5
   },
   {
-   "name": "Intel Core i5-10600K CPU @ 4.10GHz",
-   "normalized": "intel core i5-10600k",
-   "score": 203.7,
-   "samples": 164
-  },
-  {
    "name": "Intel Xeon Processor (Skylake, IBRS)",
    "normalized": "intel xeon (skylake, ibrs)",
    "score": 203.7,
    "samples": 8
   },
   {
+   "name": "Intel Core i5-10600K CPU @ 4.10GHz",
+   "normalized": "intel core i5-10600k",
+   "score": 203.3,
+   "samples": 165
+  },
+  {
    "name": "Intel Core i7-9700K CPU @ 3.60GHz",
    "normalized": "intel core i7-9700k",
    "score": 203.3,
-   "samples": 785
+   "samples": 786
   },
   {
    "name": "Intel Core 5 210H",
@@ -3761,7 +3773,13 @@
    "name": "AMD Ryzen 5 3600X 6-Core Processor",
    "normalized": "amd ryzen 5 3600x",
    "score": 202,
-   "samples": 375
+   "samples": 376
+  },
+  {
+   "name": "AMD Ryzen 5 5500F 6-Core Processor",
+   "normalized": "amd ryzen 5 5500f",
+   "score": 202,
+   "samples": 6
   },
   {
    "name": "AMD Ryzen 5 5600GT with Radeon Graphics",
@@ -3827,7 +3845,7 @@
    "name": "AMD Ryzen 5 3600 6-Core Processor",
    "normalized": "amd ryzen 5 3600",
    "score": 197.8,
-   "samples": 2101
+   "samples": 2102
   },
   {
    "name": "Intel Core Ultra 7 268V",
@@ -3935,7 +3953,7 @@
    "name": "Apple M1",
    "normalized": "apple m1",
    "score": 192.9,
-   "samples": 1532
+   "samples": 1536
   },
   {
    "name": "Intel Core Ultra 9 288V",
@@ -3946,8 +3964,8 @@
   {
    "name": "AMD Ryzen 7 2700 Eight-Core Processor",
    "normalized": "amd ryzen 7 2700 eight-core",
-   "score": 192.4,
-   "samples": 249
+   "score": 192.7,
+   "samples": 250
   },
   {
    "name": "Intel(R) Xeon(R) CPU           X5690  @ 3.47GHz",
@@ -3966,12 +3984,6 @@
    "normalized": "intel xeon e5-2643 v3",
    "score": 190.9,
    "samples": 10
-  },
-  {
-   "name": "AMD Ryzen 5 220",
-   "normalized": "amd ryzen 5 220",
-   "score": 190.6,
-   "samples": 6
   },
   {
    "name": "AMD Ryzen 5 6600H with Radeon Graphics",
@@ -4064,12 +4076,6 @@
    "samples": 595
   },
   {
-   "name": "Intel Core Ultra 7 256V",
-   "normalized": "intel core ultra 7 256v",
-   "score": 186.1,
-   "samples": 42
-  },
-  {
    "name": "Intel Core i5-10600KF CPU @ 4.10GHz",
    "normalized": "intel core i5-10600kf",
    "score": 186,
@@ -4080,6 +4086,12 @@
    "normalized": "intel xeon e5-2670 0",
    "score": 186,
    "samples": 23
+  },
+  {
+   "name": "AMD Ryzen 5 220",
+   "normalized": "amd ryzen 5 220",
+   "score": 185.7,
+   "samples": 7
   },
   {
    "name": "Intel Core i5-10500 CPU @ 3.10GHz",
@@ -4200,6 +4212,12 @@
    "normalized": "intel core i5-12450h",
    "score": 177.3,
    "samples": 371
+  },
+  {
+   "name": "Intel Core Ultra 7 256V",
+   "normalized": "intel core ultra 7 256v",
+   "score": 176.9,
+   "samples": 47
   },
   {
    "name": "AMD Ryzen 5 7545U w/ Radeon 740M Graphics",
@@ -4390,8 +4408,8 @@
   {
    "name": "Intel Core i5-10400F CPU @ 2.90GHz",
    "normalized": "intel core i5-10400f",
-   "score": 163.8,
-   "samples": 435
+   "score": 163.9,
+   "samples": 436
   },
   {
    "name": "Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz",
@@ -4421,13 +4439,13 @@
    "name": "11th Gen Intel Core i5-11400H @ 2.70GHz",
    "normalized": "intel core i5-11400h",
    "score": 162.7,
-   "samples": 425
+   "samples": 427
   },
   {
    "name": "AMD Ryzen 5 2600 Six-Core Processor",
    "normalized": "amd ryzen 5 2600 six-core",
    "score": 161.3,
-   "samples": 769
+   "samples": 770
   },
   {
    "name": "Intel Core i3-14100F",
@@ -4472,6 +4490,12 @@
    "samples": 203
   },
   {
+   "name": "Intel(R) Xeon(R) CPU           X5675  @ 3.07GHz",
+   "normalized": "intel xeon x5675",
+   "score": 155.8,
+   "samples": 52
+  },
+  {
    "name": "Intel Xeon CPU E5-2623 v3 @ 3.00GHz",
    "normalized": "intel xeon e5-2623 v3",
    "score": 155.5,
@@ -4487,7 +4511,7 @@
    "name": "AMD Ryzen 5 1600X Six-Core Processor",
    "normalized": "amd ryzen 5 1600x six-core",
    "score": 155,
-   "samples": 64
+   "samples": 66
   },
   {
    "name": "13th Gen Intel Core i3-13100",
@@ -4506,12 +4530,6 @@
    "normalized": "intel xeon e5-2667 v2",
    "score": 153.8,
    "samples": 41
-  },
-  {
-   "name": "Intel(R) Xeon(R) CPU           X5675  @ 3.07GHz",
-   "normalized": "intel xeon x5675",
-   "score": 153.8,
-   "samples": 51
   },
   {
    "name": "Intel Core i7-6850K CPU @ 3.60GHz",
@@ -4568,22 +4586,16 @@
    "samples": 15
   },
   {
-   "name": "Intel Core Ultra 7 155U",
-   "normalized": "intel core ultra 7 155u",
-   "score": 148.8,
-   "samples": 44
+   "name": "AMD Ryzen 5 7430U with Radeon Graphics",
+   "normalized": "amd ryzen 5 7430u",
+   "score": 148.5,
+   "samples": 31
   },
   {
    "name": "Intel Core i7-5930K CPU @ 3.50GHz",
    "normalized": "intel core i7-5930k",
    "score": 148.5,
    "samples": 44
-  },
-  {
-   "name": "AMD Ryzen 5 7430U with Radeon Graphics",
-   "normalized": "amd ryzen 5 7430u",
-   "score": 148.3,
-   "samples": 30
   },
   {
    "name": "13th Gen Intel Core i7-1355U",
@@ -4610,6 +4622,12 @@
    "samples": 94
   },
   {
+   "name": "Intel Core Ultra 7 155U",
+   "normalized": "intel core ultra 7 155u",
+   "score": 146.9,
+   "samples": 45
+  },
+  {
    "name": "Intel Core i5-9500 CPU @ 3.00GHz",
    "normalized": "intel core i5-9500",
    "score": 145.3,
@@ -4624,8 +4642,8 @@
   {
    "name": "AMD Ryzen 5 5500U with Radeon Graphics",
    "normalized": "amd ryzen 5 5500u",
-   "score": 143.4,
-   "samples": 336
+   "score": 142.9,
+   "samples": 337
   },
   {
    "name": "AMD Ryzen 5 Microsoft Surface Edition",
@@ -4700,22 +4718,16 @@
    "samples": 39
   },
   {
-   "name": "Intel Core i7-10850H CPU @ 2.70GHz",
-   "normalized": "intel core i7-10850h",
-   "score": 137.6,
-   "samples": 68
-  },
-  {
    "name": "Intel Xeon E-2186M  CPU @ 2.90GHz",
    "normalized": "intel xeon e-2186m",
    "score": 136.6,
    "samples": 5
   },
   {
-   "name": "AMD Ryzen 7 4700U with Radeon Graphics",
-   "normalized": "amd ryzen 7 4700u",
+   "name": "Intel Core i7-10850H CPU @ 2.70GHz",
+   "normalized": "intel core i7-10850h",
    "score": 136.5,
-   "samples": 116
+   "samples": 69
   },
   {
    "name": "Intel Core Ultra 5 125U",
@@ -4728,6 +4740,12 @@
    "normalized": "intel core i5-8600k",
    "score": 135.9,
    "samples": 154
+  },
+  {
+   "name": "AMD Ryzen 7 4700U with Radeon Graphics",
+   "normalized": "amd ryzen 7 4700u",
+   "score": 135.8,
+   "samples": 117
   },
   {
    "name": "AMD Ryzen 5 PRO 5650U with Radeon Graphics",
@@ -4871,7 +4889,7 @@
    "name": "Intel Core i7-7700K CPU @ 4.20GHz",
    "normalized": "intel core i7-7700k",
    "score": 127.6,
-   "samples": 450
+   "samples": 451
   },
   {
    "name": "Intel Core 7 150U",
@@ -4985,7 +5003,7 @@
    "name": "Intel Core i7-6700K CPU @ 4.00GHz",
    "normalized": "intel core i7-6700k",
    "score": 120.8,
-   "samples": 482
+   "samples": 483
   },
   {
    "name": "Intel Xeon W-2225 CPU @ 4.10GHz",
@@ -5176,14 +5194,14 @@
   {
    "name": "AMD Custom APU 0405",
    "normalized": "amd custom apu 0405",
-   "score": 109.8,
-   "samples": 186
+   "score": 109.7,
+   "samples": 187
   },
   {
    "name": "Intel Core i7-4790K CPU @ 4.00GHz",
    "normalized": "intel core i7-4790k",
    "score": 109.5,
-   "samples": 375
+   "samples": 378
   },
   {
    "name": "Intel Core i7-7700 CPU @ 3.60GHz",
@@ -5230,8 +5248,8 @@
   {
    "name": "AMD Ryzen 3 5300U with Radeon Graphics",
    "normalized": "amd ryzen 3 5300u",
-   "score": 105.8,
-   "samples": 64
+   "score": 105.9,
+   "samples": 65
   },
   {
    "name": "Intel Xeon CPU E3-1240 v5 @ 3.50GHz",
@@ -5444,12 +5462,6 @@
    "samples": 19
   },
   {
-   "name": "Intel Core i5-9500T CPU @ 2.20GHz",
-   "normalized": "intel core i5-9500t",
-   "score": 97.2,
-   "samples": 6
-  },
-  {
    "name": "Intel(R) Core(TM) i5-5675R CPU @ 3.10GHz",
    "normalized": "intel core i5-5675r",
    "score": 96.6,
@@ -5472,6 +5484,12 @@
    "normalized": "amd ryzen 5 pro 2400g",
    "score": 95.8,
    "samples": 15
+  },
+  {
+   "name": "Intel Core i5-9500T CPU @ 2.20GHz",
+   "normalized": "intel core i5-9500t",
+   "score": 95.7,
+   "samples": 7
   },
   {
    "name": "AMD Ryzen 5 7520U with Radeon Graphics",
@@ -5543,7 +5561,7 @@
    "name": "11th Gen Intel Core i7-1185G7 @ 3.00GHz",
    "normalized": "intel core i7-1185g7",
    "score": 92.3,
-   "samples": 135
+   "samples": 136
   },
   {
    "name": "Intel(R) Core(TM) i7-8557U CPU @ 1.70GHz",
@@ -5585,13 +5603,13 @@
    "name": "Intel Core i7-7700HQ CPU @ 2.80GHz",
    "normalized": "intel core i7-7700hq",
    "score": 91.2,
-   "samples": 415
+   "samples": 416
   },
   {
    "name": "Intel Core i7-4770 CPU @ 3.40GHz",
    "normalized": "intel core i7-4770",
    "score": 91.1,
-   "samples": 121
+   "samples": 123
   },
   {
    "name": "11th Gen Intel Core i5-1155G7 @ 2.50GHz",
@@ -5645,7 +5663,7 @@
    "name": "11th Gen Intel Core i5-1135G7 @ 2.40GHz",
    "normalized": "intel core i5-1135g7",
    "score": 89.8,
-   "samples": 622
+   "samples": 623
   },
   {
    "name": "Intel(R) Core(TM) i7-7820HQ CPU @ 2.90GHz",
@@ -5786,22 +5804,22 @@
    "samples": 14
   },
   {
-   "name": "Intel Core i5-6600K CPU @ 3.50GHz",
-   "normalized": "intel core i5-6600k",
-   "score": 83.2,
-   "samples": 104
-  },
-  {
    "name": "Intel Xeon CPU E5-2620 0 @ 2.00GHz",
    "normalized": "intel xeon e5-2620 0",
    "score": 83.2,
    "samples": 16
   },
   {
+   "name": "Intel Core i5-6600K CPU @ 3.50GHz",
+   "normalized": "intel core i5-6600k",
+   "score": 83.1,
+   "samples": 105
+  },
+  {
    "name": "11th Gen Intel Core i5-1145G7 @ 2.60GHz",
    "normalized": "intel core i5-1145g7",
-   "score": 83.1,
-   "samples": 59
+   "score": 83,
+   "samples": 62
   },
   {
    "name": "Intel Core i7 CPU       X 990  @ 3.47GHz",
@@ -5855,7 +5873,7 @@
    "name": "Intel Core i5-7600 CPU @ 3.50GHz",
    "normalized": "intel core i5-7600",
    "score": 81.3,
-   "samples": 27
+   "samples": 28
   },
   {
    "name": "Intel Xeon CPU E3-1245 v3 @ 3.40GHz",
@@ -6164,16 +6182,16 @@
    "samples": 177
   },
   {
-   "name": "AMD Ryzen 3 2200G with Radeon Vega Graphics",
-   "normalized": "amd ryzen 3 2200g",
-   "score": 69,
-   "samples": 109
-  },
-  {
    "name": "Intel Core i5-4590 CPU @ 3.30GHz",
    "normalized": "intel core i5-4590",
    "score": 69,
    "samples": 92
+  },
+  {
+   "name": "AMD Ryzen 3 2200G with Radeon Vega Graphics",
+   "normalized": "amd ryzen 3 2200g",
+   "score": 68.8,
+   "samples": 111
   },
   {
    "name": "Intel Core i5-4570R CPU @ 2.70GHz",
@@ -6185,7 +6203,7 @@
    "name": "Intel Core i7-8665U CPU @ 1.90GHz",
    "normalized": "intel core i7-8665u",
    "score": 68.8,
-   "samples": 80
+   "samples": 81
   },
   {
    "name": "Intel Core i7-4785T CPU @ 2.20GHz",
@@ -6215,7 +6233,7 @@
    "name": "Intel Core i5-6500 CPU @ 3.20GHz",
    "normalized": "intel core i5-6500",
    "score": 68.2,
-   "samples": 164
+   "samples": 165
   },
   {
    "name": "Intel(R) Core(TM) i7-3720QM CPU @ 2.60GHz",
@@ -6248,6 +6266,12 @@
    "samples": 8
   },
   {
+   "name": "Intel Core i7-8550U CPU @ 1.80GHz",
+   "normalized": "intel core i7-8550u",
+   "score": 67.7,
+   "samples": 222
+  },
+  {
    "name": "AMD Ryzen 5 3450U with Radeon Vega Mobile Gfx",
    "normalized": "amd ryzen 5 3450u",
    "score": 67.6,
@@ -6258,12 +6282,6 @@
    "normalized": "intel core i7-1065g7",
    "score": 67.6,
    "samples": 244
-  },
-  {
-   "name": "Intel Core i7-8550U CPU @ 1.80GHz",
-   "normalized": "intel core i7-8550u",
-   "score": 67.6,
-   "samples": 221
   },
   {
    "name": "Intel Core i7-3770 CPU @ 3.40GHz",
@@ -6370,8 +6388,8 @@
   {
    "name": "Intel Core i5-4570 CPU @ 3.20GHz",
    "normalized": "intel core i5-4570",
-   "score": 64.3,
-   "samples": 98
+   "score": 64.1,
+   "samples": 101
   },
   {
    "name": "Intel Core i5-4440 CPU @ 3.10GHz",
@@ -6413,7 +6431,7 @@
    "name": "Intel Core i5-8250U CPU @ 1.60GHz",
    "normalized": "intel core i5-8250u",
    "score": 63.1,
-   "samples": 327
+   "samples": 328
   },
   {
    "name": "Intel Core i3-8100T CPU @ 3.10GHz",
@@ -6674,16 +6692,16 @@
    "samples": 34
   },
   {
+   "name": "Intel Pentium CPU G4620 @ 3.70GHz",
+   "normalized": "intel pentium g4620",
+   "score": 51.5,
+   "samples": 8
+  },
+  {
    "name": "11th Gen Intel Core i3-1115G4 @ 3.00GHz",
    "normalized": "intel core i3-1115g4",
    "score": 51.2,
    "samples": 131
-  },
-  {
-   "name": "Intel Pentium CPU G4620 @ 3.70GHz",
-   "normalized": "intel pentium g4620",
-   "score": 51.1,
-   "samples": 6
   },
   {
    "name": "AMD Phenom(tm) II X6 1090T Processor",
@@ -7151,7 +7169,7 @@
    "name": "Intel Core i3-1005G1 CPU @ 1.20GHz",
    "normalized": "intel core i3-1005g1",
    "score": 37.7,
-   "samples": 132
+   "samples": 133
   },
   {
    "name": "Intel Core i3-10110U CPU @ 2.10GHz",
@@ -7370,12 +7388,6 @@
    "samples": 35
   },
   {
-   "name": "Intel Core i5-5200U CPU @ 2.20GHz",
-   "normalized": "intel core i5-5200u",
-   "score": 31.7,
-   "samples": 74
-  },
-  {
    "name": "AMD Phenom(tm) II X4 955 Processor",
    "normalized": "amd phenom ii x4 955",
    "score": 31.5,
@@ -7404,6 +7416,12 @@
    "normalized": "amd ryzen 3 3200u",
    "score": 31.3,
    "samples": 29
+  },
+  {
+   "name": "Intel Core i5-5200U CPU @ 2.20GHz",
+   "normalized": "intel core i5-5200u",
+   "score": 31.1,
+   "samples": 76
   },
   {
    "name": "Intel Core i5-4310U CPU @ 2.00GHz",
@@ -7610,6 +7628,12 @@
    "samples": 17
   },
   {
+   "name": "Intel Xeon Platinum 8375C CPU @ 2.90GHz",
+   "normalized": "intel xeon platinum 8375c",
+   "score": 27.2,
+   "samples": 15
+  },
+  {
    "name": "Intel Core i5-3320M CPU @ 2.60GHz",
    "normalized": "intel core i5-3320m",
    "score": 27.1,
@@ -7632,12 +7656,6 @@
    "normalized": "intel core i5-2415m",
    "score": 27,
    "samples": 6
-  },
-  {
-   "name": "Intel Xeon Platinum 8375C CPU @ 2.90GHz",
-   "normalized": "intel xeon platinum 8375c",
-   "score": 27,
-   "samples": 14
   },
   {
    "name": "Intel Core i5 CPU         650  @ 3.20GHz",

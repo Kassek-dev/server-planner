@@ -4107,9 +4107,9 @@
  },
  {
   "id": "dokuwiki",
-  "name": "Dokuwiki",
+  "name": "DokuWiki",
   "description": {
-   "en": "Dokuwiki — container image from LinuxServer.io."
+   "en": "DokuWiki — container image from LinuxServer.io."
   },
   "categories": [
    "documents",
@@ -4117,9 +4117,10 @@
   ],
   "popularity": 158615,
   "source": [
-   "linuxserver"
+   "linuxserver",
+   "community-scripts"
   ],
-  "confidence": "estimated",
+  "confidence": "imported",
   "deployment": {
    "kind": "single",
    "components": [
@@ -4166,13 +4167,13 @@
   },
   "requirements": {
    "min": {
-    "cpu": 0.25,
-    "memoryBytes": 268435456,
+    "cpu": 0.5,
+    "memoryBytes": 201326592,
     "diskBytes": 1000000000
    },
    "recommended": {
     "cpu": 1,
-    "memoryBytes": 536870912,
+    "memoryBytes": 402653184,
     "diskBytes": 2000000000
    }
   },
@@ -4217,7 +4218,7 @@
    {
     "id": "dokuwiki.open-ui",
     "name": {
-     "en": "Open Dokuwiki"
+     "en": "Open DokuWiki"
     },
     "roles": [
      {
@@ -4233,7 +4234,7 @@
      {
       "key": "server",
       "name": {
-       "en": "Dokuwiki"
+       "en": "DokuWiki"
       },
       "selector": {
        "kind": "self"
@@ -5600,68 +5601,6 @@
   ]
  },
  {
-  "id": "modmanager",
-  "name": "Modmanager",
-  "description": {
-   "en": "Modmanager — container image from LinuxServer.io."
-  },
-  "categories": [
-   "management"
-  ],
-  "popularity": 36093,
-  "source": [
-   "linuxserver"
-  ],
-  "confidence": "estimated",
-  "deployment": {
-   "kind": "single",
-   "components": [
-    {
-     "key": "server",
-     "name": "modmanager",
-     "role": "app",
-     "image": "lscr.io/linuxserver/modmanager",
-     "defaultTag": "latest",
-     "arch": [
-      "amd64"
-     ],
-     "platform": "linux",
-     "listeners": [],
-     "defaultPortMappings": [],
-     "volumes": []
-    }
-   ]
-  },
-  "requirements": {
-   "min": {
-    "cpu": 0.25,
-    "memoryBytes": 268435456,
-    "diskBytes": 1000000000
-   },
-   "recommended": {
-    "cpu": 1,
-    "memoryBytes": 536870912,
-    "diskBytes": 2000000000
-   }
-  },
-  "dependencies": [],
-  "provides": [],
-  "trafficPatterns": [
-   {
-    "id": "update-check",
-    "direction": "outbound",
-    "peer": {
-     "kind": "internet"
-    },
-    "protocol": "tcp",
-    "port": 443,
-    "purpose": "update-check",
-    "required": false
-   }
-  ],
-  "flows": []
- },
- {
   "id": "changedetection-io",
   "name": "changedetection.io",
   "description": {
@@ -5673,7 +5612,7 @@
   "website": "https://changedetection.io/",
   "repository": "https://github.com/dgtlmoon/changedetection.io",
   "license": "Apache-2.0",
-  "popularity": 35967,
+  "popularity": 36106,
   "source": [
    "linuxserver",
    "awesome-selfhosted"
@@ -5777,6 +5716,224 @@
       "key": "server",
       "name": {
        "en": "changedetection.io"
+      },
+      "selector": {
+       "kind": "self"
+      },
+      "userPicks": false
+     }
+    ],
+    "steps": [
+     {
+      "from": "client",
+      "to": "server",
+      "protocol": "tcp",
+      "purpose": "web-ui",
+      "resolveDns": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "modmanager",
+  "name": "Modmanager",
+  "description": {
+   "en": "Modmanager — container image from LinuxServer.io."
+  },
+  "categories": [
+   "management"
+  ],
+  "popularity": 36093,
+  "source": [
+   "linuxserver"
+  ],
+  "confidence": "estimated",
+  "deployment": {
+   "kind": "single",
+   "components": [
+    {
+     "key": "server",
+     "name": "modmanager",
+     "role": "app",
+     "image": "lscr.io/linuxserver/modmanager",
+     "defaultTag": "latest",
+     "arch": [
+      "amd64"
+     ],
+     "platform": "linux",
+     "listeners": [],
+     "defaultPortMappings": [],
+     "volumes": []
+    }
+   ]
+  },
+  "requirements": {
+   "min": {
+    "cpu": 0.25,
+    "memoryBytes": 268435456,
+    "diskBytes": 1000000000
+   },
+   "recommended": {
+    "cpu": 1,
+    "memoryBytes": 536870912,
+    "diskBytes": 2000000000
+   }
+  },
+  "dependencies": [],
+  "provides": [],
+  "trafficPatterns": [
+   {
+    "id": "update-check",
+    "direction": "outbound",
+    "peer": {
+     "kind": "internet"
+    },
+    "protocol": "tcp",
+    "port": 443,
+    "purpose": "update-check",
+    "required": false
+   }
+  ],
+  "flows": []
+ },
+ {
+  "id": "nginx",
+  "name": "NGINX",
+  "description": {
+   "en": "HTTP and reverse proxy server, mail proxy server, and generic TCP/UDP proxy server."
+  },
+  "categories": [
+   "reverse-proxy"
+  ],
+  "website": "https://nginx.org/en/",
+  "repository": "https://github.com/nginx/nginx",
+  "license": "BSD-2-Clause",
+  "popularity": 33724,
+  "source": [
+   "linuxserver",
+   "awesome-selfhosted"
+  ],
+  "confidence": "estimated",
+  "deployment": {
+   "kind": "single",
+   "components": [
+    {
+     "key": "server",
+     "name": "nginx",
+     "role": "app",
+     "image": "lscr.io/linuxserver/nginx",
+     "defaultTag": "latest",
+     "arch": [
+      "amd64",
+      "arm64"
+     ],
+     "platform": "linux",
+     "listeners": [
+      {
+       "port": 80,
+       "protocol": "tcp",
+       "purpose": "web-ui"
+      },
+      {
+       "port": 443,
+       "protocol": "tcp",
+       "purpose": "service"
+      }
+     ],
+     "defaultPortMappings": [
+      {
+       "hostPort": 80,
+       "containerPort": 80,
+       "protocol": "tcp"
+      },
+      {
+       "hostPort": 443,
+       "containerPort": 443,
+       "protocol": "tcp"
+      }
+     ],
+     "volumes": [
+      {
+       "name": "config",
+       "containerPath": "/config",
+       "purpose": "config",
+       "defaultSizeBytes": 1000000000
+      }
+     ]
+    }
+   ]
+  },
+  "requirements": {
+   "min": {
+    "cpu": 0.25,
+    "memoryBytes": 268435456,
+    "diskBytes": 1000000000
+   },
+   "recommended": {
+    "cpu": 1,
+    "memoryBytes": 536870912,
+    "diskBytes": 2000000000
+   }
+  },
+  "dependencies": [],
+  "provides": [],
+  "trafficPatterns": [
+   {
+    "id": "web-ui-tcp-80",
+    "direction": "inbound",
+    "peer": {
+     "kind": "lan-clients"
+    },
+    "protocol": "tcp",
+    "port": 80,
+    "purpose": "web-ui",
+    "required": true
+   },
+   {
+    "id": "service-tcp-443",
+    "direction": "inbound",
+    "peer": {
+     "kind": "lan-clients"
+    },
+    "protocol": "tcp",
+    "port": 443,
+    "purpose": "service",
+    "required": true
+   },
+   {
+    "id": "update-check",
+    "direction": "outbound",
+    "peer": {
+     "kind": "internet"
+    },
+    "protocol": "tcp",
+    "port": 443,
+    "purpose": "update-check",
+    "required": false
+   }
+  ],
+  "flows": [
+   {
+    "id": "nginx.open-ui",
+    "name": {
+     "en": "Open NGINX"
+    },
+    "roles": [
+     {
+      "key": "client",
+      "name": {
+       "en": "Browser"
+      },
+      "selector": {
+       "kind": "lan-clients"
+      },
+      "userPicks": true
+     },
+     {
+      "key": "server",
+      "name": {
+       "en": "NGINX"
       },
       "selector": {
        "kind": "self"
@@ -5971,162 +6128,6 @@
   ]
  },
  {
-  "id": "nginx",
-  "name": "NGINX",
-  "description": {
-   "en": "HTTP and reverse proxy server, mail proxy server, and generic TCP/UDP proxy server."
-  },
-  "categories": [
-   "reverse-proxy"
-  ],
-  "website": "https://nginx.org/en/",
-  "repository": "https://github.com/nginx/nginx",
-  "license": "BSD-2-Clause",
-  "popularity": 32904,
-  "source": [
-   "linuxserver",
-   "awesome-selfhosted"
-  ],
-  "confidence": "estimated",
-  "deployment": {
-   "kind": "single",
-   "components": [
-    {
-     "key": "server",
-     "name": "nginx",
-     "role": "app",
-     "image": "lscr.io/linuxserver/nginx",
-     "defaultTag": "latest",
-     "arch": [
-      "amd64",
-      "arm64"
-     ],
-     "platform": "linux",
-     "listeners": [
-      {
-       "port": 80,
-       "protocol": "tcp",
-       "purpose": "web-ui"
-      },
-      {
-       "port": 443,
-       "protocol": "tcp",
-       "purpose": "service"
-      }
-     ],
-     "defaultPortMappings": [
-      {
-       "hostPort": 80,
-       "containerPort": 80,
-       "protocol": "tcp"
-      },
-      {
-       "hostPort": 443,
-       "containerPort": 443,
-       "protocol": "tcp"
-      }
-     ],
-     "volumes": [
-      {
-       "name": "config",
-       "containerPath": "/config",
-       "purpose": "config",
-       "defaultSizeBytes": 1000000000
-      }
-     ]
-    }
-   ]
-  },
-  "requirements": {
-   "min": {
-    "cpu": 0.25,
-    "memoryBytes": 268435456,
-    "diskBytes": 1000000000
-   },
-   "recommended": {
-    "cpu": 1,
-    "memoryBytes": 536870912,
-    "diskBytes": 2000000000
-   }
-  },
-  "dependencies": [],
-  "provides": [],
-  "trafficPatterns": [
-   {
-    "id": "web-ui-tcp-80",
-    "direction": "inbound",
-    "peer": {
-     "kind": "lan-clients"
-    },
-    "protocol": "tcp",
-    "port": 80,
-    "purpose": "web-ui",
-    "required": true
-   },
-   {
-    "id": "service-tcp-443",
-    "direction": "inbound",
-    "peer": {
-     "kind": "lan-clients"
-    },
-    "protocol": "tcp",
-    "port": 443,
-    "purpose": "service",
-    "required": true
-   },
-   {
-    "id": "update-check",
-    "direction": "outbound",
-    "peer": {
-     "kind": "internet"
-    },
-    "protocol": "tcp",
-    "port": 443,
-    "purpose": "update-check",
-    "required": false
-   }
-  ],
-  "flows": [
-   {
-    "id": "nginx.open-ui",
-    "name": {
-     "en": "Open NGINX"
-    },
-    "roles": [
-     {
-      "key": "client",
-      "name": {
-       "en": "Browser"
-      },
-      "selector": {
-       "kind": "lan-clients"
-      },
-      "userPicks": true
-     },
-     {
-      "key": "server",
-      "name": {
-       "en": "NGINX"
-      },
-      "selector": {
-       "kind": "self"
-      },
-      "userPicks": false
-     }
-    ],
-    "steps": [
-     {
-      "from": "client",
-      "to": "server",
-      "protocol": "tcp",
-      "purpose": "web-ui",
-      "resolveDns": true
-     }
-    ]
-   }
-  ]
- },
- {
   "id": "cops",
   "name": "Cops",
   "description": {
@@ -6296,7 +6297,7 @@
   "website": "https://js.wiki/",
   "repository": "https://github.com/Requarks/wiki",
   "license": "AGPL-3.0",
-  "popularity": 29360,
+  "popularity": 29406,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -7767,7 +7768,7 @@
   "website": "https://planka.app/",
   "repository": "https://github.com/plankanban/planka",
   "license": "⊘ Proprietary",
-  "popularity": 12703,
+  "popularity": 12717,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8037,7 +8038,7 @@
   "website": "https://www.kavitareader.com/",
   "repository": "https://github.com/Kareadita/Kavita",
   "license": "GPL-3.0",
-  "popularity": 12167,
+  "popularity": 12197,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8179,7 +8180,7 @@
   "website": "https://healthchecks.io/",
   "repository": "https://github.com/healthchecks/healthchecks",
   "license": "BSD-3-Clause",
-  "popularity": 10540,
+  "popularity": 10565,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8332,7 +8333,7 @@
   "website": "https://grocy.info/",
   "repository": "https://github.com/grocy/grocy",
   "license": "MIT",
-  "popularity": 9705,
+  "popularity": 9715,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8470,12 +8471,13 @@
   "website": "https://hedgedoc.org/",
   "repository": "https://github.com/hedgedoc/hedgedoc",
   "license": "AGPL-3.0",
-  "popularity": 7519,
+  "popularity": 7533,
   "source": [
    "linuxserver",
-   "awesome-selfhosted"
+   "awesome-selfhosted",
+   "community-scripts"
   ],
-  "confidence": "estimated",
+  "confidence": "imported",
   "deployment": {
    "kind": "single",
    "components": [
@@ -8517,14 +8519,14 @@
   },
   "requirements": {
    "min": {
-    "cpu": 0.25,
-    "memoryBytes": 268435456,
-    "diskBytes": 1000000000
+    "cpu": 1,
+    "memoryBytes": 805306368,
+    "diskBytes": 3000000000
    },
    "recommended": {
-    "cpu": 1,
-    "memoryBytes": 536870912,
-    "diskBytes": 2000000000
+    "cpu": 2,
+    "memoryBytes": 1610612736,
+    "diskBytes": 6000000000
    }
   },
   "dependencies": [],
@@ -8759,7 +8761,7 @@
   "website": "https://thelounge.chat/",
   "repository": "https://github.com/thelounge/thelounge",
   "license": "MIT",
-  "popularity": 6378,
+  "popularity": 6383,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8896,7 +8898,7 @@
   "website": "https://docs.speedtest-tracker.dev/",
   "repository": "https://github.com/alexjustesen/speedtest-tracker",
   "license": "MIT",
-  "popularity": 6097,
+  "popularity": 6110,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9034,7 +9036,7 @@
   "website": "https://lidarr.audio/",
   "repository": "https://github.com/Lidarr/Lidarr",
   "license": "GPL-3.0",
-  "popularity": 5844,
+  "popularity": 5861,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9181,7 +9183,7 @@
   "website": "https://github.com/Yooooomi/your_spotify",
   "repository": "https://github.com/Yooooomi/your_spotify",
   "license": "MIT",
-  "popularity": 4632,
+  "popularity": 4634,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9332,7 +9334,7 @@
   "website": "https://lycheeorg.github.io/",
   "repository": "https://github.com/LycheeOrg/Lychee",
   "license": "MIT",
-  "popularity": 4333,
+  "popularity": 4339,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9474,7 +9476,7 @@
   "website": "https://openspeedtest.com/",
   "repository": "https://github.com/openspeedtest/Speed-Test",
   "license": "MIT",
-  "popularity": 3868,
+  "popularity": 3881,
   "source": [
    "linuxserver",
    "awesome-selfhosted"
@@ -9609,7 +9611,7 @@
   "website": "https://manyfold.app",
   "repository": "https://github.com/manyfold3d/manyfold",
   "license": "MIT",
-  "popularity": 2260,
+  "popularity": 2268,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9908,7 +9910,7 @@
   "website": "https://mylar.nerdfirehurricane.com/",
   "repository": "https://github.com/MylarComics/mylar3",
   "license": "GPL-3.0",
-  "popularity": 131,
+  "popularity": 134,
   "source": [
    "linuxserver",
    "awesome-selfhosted",

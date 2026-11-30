@@ -5,8 +5,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 72384078,
-  "updatedAt": "2026-11-23T08:32:06.904Z"
+  "sizeBytes": 70503263,
+  "updatedAt": "2026-11-30T06:54:48.830Z"
  },
  {
   "image": "adguard/adguardhome",
@@ -24,8 +24,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 31517317,
-  "updatedAt": "2026-11-23T06:50:25.174Z"
+  "sizeBytes": 31550729,
+  "updatedAt": "2026-11-30T04:24:08.275Z"
  },
  {
   "image": "archivebox/archivebox",
@@ -33,8 +33,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 1013249985,
-  "updatedAt": "2026-11-23T09:59:12.258Z"
+  "sizeBytes": 997111198,
+  "updatedAt": "2026-11-30T12:35:14.424Z"
  },
  {
   "image": "authelia/authelia",
@@ -42,18 +42,18 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 31238920,
-  "updatedAt": "2026-11-23T11:38:08.850Z"
+  "sizeBytes": 31548995,
+  "updatedAt": "2026-11-30T12:41:23.211Z"
  },
  {
   "image": "b3log/siyuan",
-  "version": "v3.8.11",
+  "version": "v3.8.12",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 132665780,
-  "updatedAt": "2026-11-19T15:45:47.368Z"
+  "sizeBytes": 135480671,
+  "updatedAt": "2026-11-24T07:33:48.213Z"
  },
  {
   "image": "b4bz/homer",
@@ -67,13 +67,13 @@
  },
  {
   "image": "bellamy/wallos",
-  "version": "5.11.3",
+  "version": "5.13.0",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 71090510,
-  "updatedAt": "2026-11-20T21:17:51.988Z"
+  "sizeBytes": 71473757,
+  "updatedAt": "2026-11-29T12:05:09.646Z"
  },
  {
   "image": "binwiederhier/ntfy",
@@ -82,8 +82,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 36983490,
-  "updatedAt": "2026-11-16T11:10:13.953Z"
+  "sizeBytes": 37024732,
+  "updatedAt": "2026-11-27T17:08:36.392Z"
  },
  {
   "image": "caddy",
@@ -97,13 +97,13 @@
  },
  {
   "image": "cloudflare/cloudflared",
-  "version": "2026.11.1",
+  "version": "2026.11.2",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 29724559,
-  "updatedAt": "2026-11-17T15:20:43.909Z"
+  "sizeBytes": 29729434,
+  "updatedAt": "2026-11-23T13:18:30.683Z"
  },
  {
   "image": "containrrr/watchtower",
@@ -136,12 +136,13 @@
  },
  {
   "image": "deluan/navidrome",
+  "version": "0.65.0",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 92015468,
-  "updatedAt": "2026-11-23T10:24:00.010Z"
+  "sizeBytes": 95749746,
+  "updatedAt": "2026-11-29T21:24:18.747Z"
  },
  {
   "image": "eclipse-mosquitto",
@@ -188,8 +189,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 278389411,
-  "updatedAt": "2026-11-19T07:15:45.827Z"
+  "sizeBytes": 289073816,
+  "updatedAt": "2026-11-28T17:37:53.222Z"
  },
  {
   "image": "freshrss/freshrss",
@@ -203,23 +204,23 @@
  },
  {
   "image": "getmeili/meilisearch",
-  "version": "v1.58.0",
+  "version": "v1.59.0",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 105659878,
-  "updatedAt": "2026-11-23T10:41:43.072Z"
+  "sizeBytes": 108743250,
+  "updatedAt": "2026-11-30T09:31:17.259Z"
  },
  {
   "image": "ghostfolio/ghostfolio",
-  "version": "3.100.0",
+  "version": "3.101.0",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 337667488,
-  "updatedAt": "2026-11-15T03:49:26.157Z"
+  "sizeBytes": 337675352,
+  "updatedAt": "2026-11-28T11:24:01.582Z"
  },
  {
   "image": "gitea/gitea",
@@ -253,23 +254,23 @@
  },
  {
   "image": "gotson/komga",
-  "version": "1.30.1",
+  "version": "1.30.2",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 253257962,
-  "updatedAt": "2026-11-10T06:05:47.377Z"
+  "sizeBytes": 259614986,
+  "updatedAt": "2026-11-24T02:37:39.055Z"
  },
  {
   "image": "grafana/grafana",
-  "version": "13.1",
+  "version": "13.0",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 385060720,
-  "updatedAt": "2026-11-10T17:47:38.795Z"
+  "sizeBytes": 360020325,
+  "updatedAt": "2026-11-24T16:30:03.720Z"
  },
  {
   "image": "grafana/loki",
@@ -277,8 +278,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 41217201,
-  "updatedAt": "2026-11-23T11:16:42.286Z"
+  "sizeBytes": 41862106,
+  "updatedAt": "2026-11-30T11:58:18.351Z"
  },
  {
   "image": "guacamole/guacamole",
@@ -286,8 +287,8 @@
   "arch": [
    "amd64"
   ],
-  "sizeBytes": 421997800,
-  "updatedAt": "2026-11-23T01:06:57.687Z"
+  "sizeBytes": 421997785,
+  "updatedAt": "2026-11-30T01:07:01.212Z"
  },
  {
   "image": "guacamole/guacd",
@@ -295,17 +296,18 @@
   "arch": [
    "amd64"
   ],
-  "sizeBytes": 131984085,
-  "updatedAt": "2026-11-23T02:27:58.561Z"
+  "sizeBytes": 131984147,
+  "updatedAt": "2026-11-30T02:27:55.118Z"
  },
  {
   "image": "headscale/headscale",
+  "version": "v0.29",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 52985689,
-  "updatedAt": "2026-11-23T09:21:32.891Z"
+  "sizeBytes": 32055919,
+  "updatedAt": "2026-11-26T16:11:58.273Z"
  },
  {
   "image": "henrygd/beszel",
@@ -333,18 +335,18 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 444338251,
-  "updatedAt": "2026-11-15T10:19:38.534Z"
+  "sizeBytes": 443375468,
+  "updatedAt": "2026-11-30T10:20:42.153Z"
  },
  {
   "image": "influxdb",
-  "version": "1.12.4",
+  "version": "1.13.2",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 112648325,
-  "updatedAt": "2026-11-18T22:21:47.339Z"
+  "sizeBytes": 112648323,
+  "updatedAt": "2026-11-24T07:21:14.538Z"
  },
  {
   "image": "jc21/nginx-proxy-manager",
@@ -368,13 +370,13 @@
  },
  {
   "image": "jokobsk/netalertx",
-  "version": "26.10",
+  "version": "26.11",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 118574362,
-  "updatedAt": "2026-10-28T14:10:58.375Z"
+  "sizeBytes": 121394801,
+  "updatedAt": "2026-11-30T08:37:25.033Z"
  },
  {
   "image": "joplin/server",
@@ -413,8 +415,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 125964291,
-  "updatedAt": "2026-11-22T22:25:36.828Z"
+  "sizeBytes": 126279010,
+  "updatedAt": "2026-11-29T13:03:43.642Z"
  },
  {
   "image": "lldap/lldap",
@@ -430,8 +432,8 @@
   "arch": [
    "amd64"
   ],
-  "sizeBytes": 9116598690,
-  "updatedAt": "2026-11-23T11:47:49.835Z"
+  "sizeBytes": 9118718191,
+  "updatedAt": "2026-11-30T08:16:13.610Z"
  },
  {
   "image": "louislam/dockge",
@@ -455,26 +457,27 @@
  },
  {
   "image": "mariadb",
-  "version": "10.6.28",
+  "version": "13.1.2",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 103802142,
-  "updatedAt": "2026-11-20T08:35:40.538Z"
+  "sizeBytes": 122787069,
+  "updatedAt": "2026-11-28T08:40:36.343Z"
  },
  {
   "image": "matrixdotorg/synapse",
+  "version": "v1.166.0",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 96611237,
-  "updatedAt": "2026-11-20T15:01:38.775Z"
+  "sizeBytes": 106667608,
+  "updatedAt": "2026-11-24T17:05:36.556Z"
  },
  {
   "image": "mattermost/mattermost-team-edition",
-  "version": "12.1",
+  "version": "11.11",
   "arch": [
    "amd64"
   ],
@@ -488,18 +491,18 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 32280777,
-  "updatedAt": "2026-11-05T14:34:43.694Z"
+  "sizeBytes": 32266837,
+  "updatedAt": "2026-11-25T05:34:42.491Z"
  },
  {
   "image": "miniflux/miniflux",
-  "version": "2.3.5",
+  "version": "2.3.6",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 14316349,
-  "updatedAt": "2026-11-02T04:12:58.722Z"
+  "sizeBytes": 14339346,
+  "updatedAt": "2026-11-29T22:02:01.121Z"
  },
  {
   "image": "mintplexlabs/anythingllm",
@@ -508,8 +511,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 1188313192,
-  "updatedAt": "2026-11-21T01:40:40.491Z"
+  "sizeBytes": 1188316577,
+  "updatedAt": "2026-11-24T18:15:00.072Z"
  },
  {
   "image": "mongo",
@@ -537,8 +540,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 24641489,
-  "updatedAt": "2026-11-22T09:22:48.949Z"
+  "sizeBytes": 30626305,
+  "updatedAt": "2026-11-28T05:55:20.258Z"
  },
  {
   "image": "netdata/netdata",
@@ -547,8 +550,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 338839499,
-  "updatedAt": "2026-11-23T01:36:15.254Z"
+  "sizeBytes": 332235601,
+  "updatedAt": "2026-11-30T01:28:49.855Z"
  },
  {
   "image": "nextcloud",
@@ -557,8 +560,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 516676333,
-  "updatedAt": "2026-11-19T22:52:27.136Z"
+  "sizeBytes": 516577814,
+  "updatedAt": "2026-11-30T10:51:14.161Z"
  },
  {
   "image": "nicolargo/glances",
@@ -582,23 +585,22 @@
  },
  {
   "image": "ollama/ollama",
-  "version": "0.40.17",
+  "version": "0.40.19",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 3398218366,
-  "updatedAt": "2026-11-21T04:05:26.500Z"
+  "sizeBytes": 3434954372,
+  "updatedAt": "2026-11-27T21:47:52.396Z"
  },
  {
   "image": "outlinewiki/outline",
-  "version": "1.13.0",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 269639007,
-  "updatedAt": "2026-11-15T15:57:14.007Z"
+  "sizeBytes": 264927522,
+  "updatedAt": "2026-11-30T03:07:23.129Z"
  },
  {
   "image": "photoprism/photoprism",
@@ -640,13 +642,13 @@
  },
  {
   "image": "postgres",
-  "version": "15.20",
+  "version": "16.16",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 164205747,
-  "updatedAt": "2026-11-22T04:07:24.528Z"
+  "sizeBytes": 169873667,
+  "updatedAt": "2026-11-26T13:08:39.566Z"
  },
  {
   "image": "prom/node-exporter",
@@ -670,22 +672,23 @@
  },
  {
   "image": "redis",
+  "version": "8.8.4",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 58688861,
-  "updatedAt": "2026-11-16T00:05:19.464Z"
+  "sizeBytes": 58875670,
+  "updatedAt": "2026-11-27T00:06:26.929Z"
  },
  {
   "image": "restic/rest-server",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 7916201,
-  "updatedAt": "2025-05-31T20:31:33.395Z"
+  "sizeBytes": 8269372,
+  "updatedAt": "2026-11-23T20:45:39.545Z"
  },
  {
   "image": "rustdesk/rustdesk-server",
@@ -699,13 +702,12 @@
  },
  {
   "image": "seafileltd/seafile-mc",
-  "version": "13.0.30",
+  "version": "14.0.11",
   "arch": [
-   "amd64",
-   "arm64"
+   "amd64"
   ],
-  "sizeBytes": 561322728,
-  "updatedAt": "2026-11-21T06:16:13.228Z"
+  "sizeBytes": 526855149,
+  "updatedAt": "2026-11-26T09:36:51.684Z"
  },
  {
   "image": "searxng/searxng",
@@ -713,8 +715,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 103036551,
-  "updatedAt": "2026-11-23T07:21:33.690Z"
+  "sizeBytes": 102779738,
+  "updatedAt": "2026-11-30T07:03:22.884Z"
  },
  {
   "image": "sissbruecker/linkding",
@@ -778,23 +780,23 @@
  },
  {
   "image": "traefik",
-  "version": "v3.7.19",
+  "version": "v3.8.0",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 55284998,
-  "updatedAt": "2026-11-19T02:09:51.548Z"
+  "sizeBytes": 64231384,
+  "updatedAt": "2026-11-24T11:09:56.202Z"
  },
  {
   "image": "triliumnext/trilium",
-  "version": "v0.107.0",
+  "version": "v0.108.0",
   "arch": [
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 154156417,
-  "updatedAt": "2026-11-08T22:05:36.458Z"
+  "sizeBytes": 157508264,
+  "updatedAt": "2026-11-29T08:56:57.270Z"
  },
  {
   "image": "twinproduction/gatus",
@@ -813,8 +815,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 346238460,
-  "updatedAt": "2026-11-18T18:43:41.397Z"
+  "sizeBytes": 348820796,
+  "updatedAt": "2026-11-24T15:56:05.304Z"
  },
  {
   "image": "valkey/valkey",
@@ -823,8 +825,8 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 47368486,
-  "updatedAt": "2026-11-19T19:52:09.121Z"
+  "sizeBytes": 47350104,
+  "updatedAt": "2026-11-26T11:21:28.184Z"
  },
  {
   "image": "vaultwarden/server",
@@ -853,24 +855,24 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 115160330,
-  "updatedAt": "2026-11-22T14:35:05.870Z"
+  "sizeBytes": 115132526,
+  "updatedAt": "2026-11-24T09:28:03.129Z"
  },
  {
   "image": "woodpeckerci/woodpecker-agent",
   "arch": [
    "amd64"
   ],
-  "sizeBytes": 21155440,
-  "updatedAt": "2026-11-23T11:24:30.275Z"
+  "sizeBytes": 21158983,
+  "updatedAt": "2026-11-30T12:31:31.074Z"
  },
  {
   "image": "woodpeckerci/woodpecker-server",
   "arch": [
    "amd64"
   ],
-  "sizeBytes": 25303838,
-  "updatedAt": "2026-11-23T11:31:45.372Z"
+  "sizeBytes": 25329579,
+  "updatedAt": "2026-11-30T12:35:30.617Z"
  },
  {
   "image": "zwavejs/zwave-js-ui",
@@ -879,7 +881,7 @@
    "amd64",
    "arm64"
   ],
-  "sizeBytes": 86230101,
-  "updatedAt": "2026-11-16T15:56:59.281Z"
+  "sizeBytes": 86367295,
+  "updatedAt": "2026-11-30T08:48:37.382Z"
  }
 ]
