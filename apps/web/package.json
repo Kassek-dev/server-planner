@@ -28,8 +28,8 @@
     "lucide-react": "1.73.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-i18next": "18.0.1",
-    "react-router": "8.5.1",
+    "react-i18next": "18.0.3",
+    "react-router": "8.5.3",
     "zustand": "5.1.0"
   },
   "devDependencies": {
@@ -37,7 +37,7 @@
     "@server-planner/catalog-builder": "workspace:*",
     "@tailwindcss/vite": "4.3.5",
     "@testing-library/react": "16.3.3",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.0",
     "fake-indexeddb": "6.2.8",
