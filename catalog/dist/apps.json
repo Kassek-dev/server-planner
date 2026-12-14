@@ -5612,7 +5612,7 @@
   "website": "https://changedetection.io/",
   "repository": "https://github.com/dgtlmoon/changedetection.io",
   "license": "Apache-2.0",
-  "popularity": 36106,
+  "popularity": 36397,
   "source": [
    "linuxserver",
    "awesome-selfhosted"
@@ -5809,7 +5809,7 @@
   "website": "https://nginx.org/en/",
   "repository": "https://github.com/nginx/nginx",
   "license": "BSD-2-Clause",
-  "popularity": 33724,
+  "popularity": 34501,
   "source": [
    "linuxserver",
    "awesome-selfhosted"
@@ -6297,7 +6297,7 @@
   "website": "https://js.wiki/",
   "repository": "https://github.com/Requarks/wiki",
   "license": "AGPL-3.0",
-  "popularity": 29406,
+  "popularity": 29495,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -7768,7 +7768,7 @@
   "website": "https://planka.app/",
   "repository": "https://github.com/plankanban/planka",
   "license": "⊘ Proprietary",
-  "popularity": 12717,
+  "popularity": 12751,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8038,7 +8038,7 @@
   "website": "https://www.kavitareader.com/",
   "repository": "https://github.com/Kareadita/Kavita",
   "license": "GPL-3.0",
-  "popularity": 12197,
+  "popularity": 12298,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8180,7 +8180,7 @@
   "website": "https://healthchecks.io/",
   "repository": "https://github.com/healthchecks/healthchecks",
   "license": "BSD-3-Clause",
-  "popularity": 10565,
+  "popularity": 10613,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8333,7 +8333,7 @@
   "website": "https://grocy.info/",
   "repository": "https://github.com/grocy/grocy",
   "license": "MIT",
-  "popularity": 9715,
+  "popularity": 9757,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8471,7 +8471,7 @@
   "website": "https://hedgedoc.org/",
   "repository": "https://github.com/hedgedoc/hedgedoc",
   "license": "AGPL-3.0",
-  "popularity": 7533,
+  "popularity": 7619,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8761,7 +8761,7 @@
   "website": "https://thelounge.chat/",
   "repository": "https://github.com/thelounge/thelounge",
   "license": "MIT",
-  "popularity": 6383,
+  "popularity": 6382,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8898,7 +8898,7 @@
   "website": "https://docs.speedtest-tracker.dev/",
   "repository": "https://github.com/alexjustesen/speedtest-tracker",
   "license": "MIT",
-  "popularity": 6110,
+  "popularity": 6140,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9036,7 +9036,7 @@
   "website": "https://lidarr.audio/",
   "repository": "https://github.com/Lidarr/Lidarr",
   "license": "GPL-3.0",
-  "popularity": 5861,
+  "popularity": 5885,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9183,7 +9183,7 @@
   "website": "https://github.com/Yooooomi/your_spotify",
   "repository": "https://github.com/Yooooomi/your_spotify",
   "license": "MIT",
-  "popularity": 4634,
+  "popularity": 4655,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9334,7 +9334,7 @@
   "website": "https://lycheeorg.github.io/",
   "repository": "https://github.com/LycheeOrg/Lychee",
   "license": "MIT",
-  "popularity": 4339,
+  "popularity": 4348,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9476,7 +9476,7 @@
   "website": "https://openspeedtest.com/",
   "repository": "https://github.com/openspeedtest/Speed-Test",
   "license": "MIT",
-  "popularity": 3881,
+  "popularity": 3898,
   "source": [
    "linuxserver",
    "awesome-selfhosted"
@@ -9611,7 +9611,7 @@
   "website": "https://manyfold.app",
   "repository": "https://github.com/manyfold3d/manyfold",
   "license": "MIT",
-  "popularity": 2268,
+  "popularity": 2288,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9910,7 +9910,7 @@
   "website": "https://mylar.nerdfirehurricane.com/",
   "repository": "https://github.com/MylarComics/mylar3",
   "license": "GPL-3.0",
-  "popularity": 134,
+  "popularity": 136,
   "source": [
    "linuxserver",
    "awesome-selfhosted",

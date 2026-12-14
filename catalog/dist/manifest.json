@@ -1,26 +1,26 @@
 {
  "format": "server-planner/catalog",
  "schemaVersion": 1,
- "catalogVersion": "2026.49",
- "generatedAt": "2026-11-30T12:57:19.673Z",
+ "catalogVersion": "2026.51",
+ "generatedAt": "2026-12-14T18:33:52.891Z",
  "minAppVersion": "1.1.0",
  "files": [
   {
    "name": "apps.json",
-   "sha256": "e628d566aa8bf22154d52c2d8a2e46b2f7ba36fa4d9d04a5a213f8d190e4a158",
+   "sha256": "f497e4fcff423e6fffe21385a39d773a99d05e45732a1ba5482701b423309860",
    "bytes": 179768,
    "records": 73
   },
   {
    "name": "perf.json",
-   "sha256": "7c47579e1d83918c25dbf245372330dc51662b16f623fb68bddc97d47bd901b6",
-   "bytes": 178419,
-   "records": 1322
+   "sha256": "88378b77f585fd7f23ad16f3ef7a29d3a45a2c7801f28da0369afe4109914253",
+   "bytes": 178908,
+   "records": 1326
   },
   {
    "name": "images.json",
-   "sha256": "bff0e83bf5abe2465170b234ce5d28c471deb924eb2c215cc080409ff522c42a",
-   "bytes": 14911,
+   "sha256": "afb84a78fc64119ecb8cb0049c56de877f62cfd3878f0c8289c3154dbf69c802",
+   "bytes": 14872,
    "records": 91
   }
  ],
@@ -31,7 +31,7 @@
    "url": "https://www.linuxserver.io",
    "license": "facts only",
    "status": "ok",
-   "fetchedAt": "2026-11-30T12:57:19.673Z",
+   "fetchedAt": "2026-12-14T18:33:52.891Z",
    "records": 202
   },
   {
@@ -40,8 +40,8 @@
    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
    "license": "CC BY-SA 3.0",
    "status": "ok",
-   "fetchedAt": "2026-11-30T12:57:19.673Z",
-   "records": 768
+   "fetchedAt": "2026-12-14T18:33:52.891Z",
+   "records": 773
   },
   {
    "id": "community-scripts",
@@ -49,8 +49,8 @@
    "url": "https://github.com/community-scripts/ProxmoxVE",
    "license": "MIT",
    "status": "ok",
-   "fetchedAt": "2026-11-30T12:57:19.673Z",
-   "records": 724
+   "fetchedAt": "2026-12-14T18:33:52.891Z",
+   "records": 742
   },
   {
    "id": "blender",
@@ -58,8 +58,8 @@
    "url": "https://opendata.blender.org",
    "license": "CC0 1.0",
    "status": "ok",
-   "fetchedAt": "2026-11-30T12:57:19.673Z",
-   "records": 1322
+   "fetchedAt": "2026-12-14T18:33:52.891Z",
+   "records": 1326
   },
   {
    "id": "dockerhub",
@@ -67,7 +67,7 @@
    "url": "https://hub.docker.com",
    "license": "facts only",
    "status": "ok",
-   "fetchedAt": "2026-11-30T12:57:19.673Z",
+   "fetchedAt": "2026-12-14T18:33:52.891Z",
    "records": 91
   }
  ]
