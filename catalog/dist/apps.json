@@ -5612,7 +5612,7 @@
   "website": "https://changedetection.io/",
   "repository": "https://github.com/dgtlmoon/changedetection.io",
   "license": "Apache-2.0",
-  "popularity": 36397,
+  "popularity": 36673,
   "source": [
    "linuxserver",
    "awesome-selfhosted"
@@ -5809,7 +5809,7 @@
   "website": "https://nginx.org/en/",
   "repository": "https://github.com/nginx/nginx",
   "license": "BSD-2-Clause",
-  "popularity": 34501,
+  "popularity": 34680,
   "source": [
    "linuxserver",
    "awesome-selfhosted"
@@ -6297,7 +6297,7 @@
   "website": "https://js.wiki/",
   "repository": "https://github.com/Requarks/wiki",
   "license": "AGPL-3.0",
-  "popularity": 29495,
+  "popularity": 29541,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -7768,7 +7768,7 @@
   "website": "https://planka.app/",
   "repository": "https://github.com/plankanban/planka",
   "license": "⊘ Proprietary",
-  "popularity": 12751,
+  "popularity": 12767,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -7873,6 +7873,149 @@
       "key": "server",
       "name": {
        "en": "Planka"
+      },
+      "selector": {
+       "kind": "self"
+      },
+      "userPicks": false
+     }
+    ],
+    "steps": [
+     {
+      "from": "client",
+      "to": "server",
+      "protocol": "tcp",
+      "purpose": "web-ui",
+      "resolveDns": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kavita",
+  "name": "Kavita",
+  "description": {
+   "en": "Cross-platform e-book/manga/comic/pdf server and web reader with user management, ratings and reviews, and metadata support."
+  },
+  "categories": [
+   "media",
+   "documents",
+   "management"
+  ],
+  "website": "https://www.kavitareader.com/",
+  "repository": "https://github.com/Kareadita/Kavita",
+  "license": "GPL-3.0",
+  "popularity": 12395,
+  "source": [
+   "linuxserver",
+   "awesome-selfhosted",
+   "community-scripts"
+  ],
+  "confidence": "imported",
+  "deployment": {
+   "kind": "single",
+   "components": [
+    {
+     "key": "server",
+     "name": "kavita",
+     "role": "app",
+     "image": "lscr.io/linuxserver/kavita",
+     "defaultTag": "latest",
+     "arch": [
+      "amd64",
+      "arm64"
+     ],
+     "platform": "linux",
+     "listeners": [
+      {
+       "port": 5000,
+       "protocol": "tcp",
+       "purpose": "web-ui"
+      }
+     ],
+     "defaultPortMappings": [
+      {
+       "hostPort": 5000,
+       "containerPort": 5000,
+       "protocol": "tcp"
+      }
+     ],
+     "volumes": [
+      {
+       "name": "config",
+       "containerPath": "/config",
+       "purpose": "config",
+       "defaultSizeBytes": 1000000000
+      },
+      {
+       "name": "data",
+       "containerPath": "/data",
+       "purpose": "data"
+      }
+     ]
+    }
+   ]
+  },
+  "requirements": {
+   "min": {
+    "cpu": 1,
+    "memoryBytes": 805306368,
+    "diskBytes": 3000000000
+   },
+   "recommended": {
+    "cpu": 2,
+    "memoryBytes": 1610612736,
+    "diskBytes": 6000000000
+   }
+  },
+  "dependencies": [],
+  "provides": [],
+  "trafficPatterns": [
+   {
+    "id": "web-ui-tcp-5000",
+    "direction": "inbound",
+    "peer": {
+     "kind": "lan-clients"
+    },
+    "protocol": "tcp",
+    "port": 5000,
+    "purpose": "web-ui",
+    "required": true
+   },
+   {
+    "id": "update-check",
+    "direction": "outbound",
+    "peer": {
+     "kind": "internet"
+    },
+    "protocol": "tcp",
+    "port": 443,
+    "purpose": "update-check",
+    "required": false
+   }
+  ],
+  "flows": [
+   {
+    "id": "kavita.open-ui",
+    "name": {
+     "en": "Open Kavita"
+    },
+    "roles": [
+     {
+      "key": "client",
+      "name": {
+       "en": "Browser"
+      },
+      "selector": {
+       "kind": "lan-clients"
+      },
+      "userPicks": true
+     },
+     {
+      "key": "server",
+      "name": {
+       "en": "Kavita"
       },
       "selector": {
        "kind": "self"
@@ -8025,149 +8168,6 @@
   ]
  },
  {
-  "id": "kavita",
-  "name": "Kavita",
-  "description": {
-   "en": "Cross-platform e-book/manga/comic/pdf server and web reader with user management, ratings and reviews, and metadata support."
-  },
-  "categories": [
-   "media",
-   "documents",
-   "management"
-  ],
-  "website": "https://www.kavitareader.com/",
-  "repository": "https://github.com/Kareadita/Kavita",
-  "license": "GPL-3.0",
-  "popularity": 12298,
-  "source": [
-   "linuxserver",
-   "awesome-selfhosted",
-   "community-scripts"
-  ],
-  "confidence": "imported",
-  "deployment": {
-   "kind": "single",
-   "components": [
-    {
-     "key": "server",
-     "name": "kavita",
-     "role": "app",
-     "image": "lscr.io/linuxserver/kavita",
-     "defaultTag": "latest",
-     "arch": [
-      "amd64",
-      "arm64"
-     ],
-     "platform": "linux",
-     "listeners": [
-      {
-       "port": 5000,
-       "protocol": "tcp",
-       "purpose": "web-ui"
-      }
-     ],
-     "defaultPortMappings": [
-      {
-       "hostPort": 5000,
-       "containerPort": 5000,
-       "protocol": "tcp"
-      }
-     ],
-     "volumes": [
-      {
-       "name": "config",
-       "containerPath": "/config",
-       "purpose": "config",
-       "defaultSizeBytes": 1000000000
-      },
-      {
-       "name": "data",
-       "containerPath": "/data",
-       "purpose": "data"
-      }
-     ]
-    }
-   ]
-  },
-  "requirements": {
-   "min": {
-    "cpu": 1,
-    "memoryBytes": 805306368,
-    "diskBytes": 3000000000
-   },
-   "recommended": {
-    "cpu": 2,
-    "memoryBytes": 1610612736,
-    "diskBytes": 6000000000
-   }
-  },
-  "dependencies": [],
-  "provides": [],
-  "trafficPatterns": [
-   {
-    "id": "web-ui-tcp-5000",
-    "direction": "inbound",
-    "peer": {
-     "kind": "lan-clients"
-    },
-    "protocol": "tcp",
-    "port": 5000,
-    "purpose": "web-ui",
-    "required": true
-   },
-   {
-    "id": "update-check",
-    "direction": "outbound",
-    "peer": {
-     "kind": "internet"
-    },
-    "protocol": "tcp",
-    "port": 443,
-    "purpose": "update-check",
-    "required": false
-   }
-  ],
-  "flows": [
-   {
-    "id": "kavita.open-ui",
-    "name": {
-     "en": "Open Kavita"
-    },
-    "roles": [
-     {
-      "key": "client",
-      "name": {
-       "en": "Browser"
-      },
-      "selector": {
-       "kind": "lan-clients"
-      },
-      "userPicks": true
-     },
-     {
-      "key": "server",
-      "name": {
-       "en": "Kavita"
-      },
-      "selector": {
-       "kind": "self"
-      },
-      "userPicks": false
-     }
-    ],
-    "steps": [
-     {
-      "from": "client",
-      "to": "server",
-      "protocol": "tcp",
-      "purpose": "web-ui",
-      "resolveDns": true
-     }
-    ]
-   }
-  ]
- },
- {
   "id": "healthchecks",
   "name": "Healthchecks",
   "description": {
@@ -8180,7 +8180,7 @@
   "website": "https://healthchecks.io/",
   "repository": "https://github.com/healthchecks/healthchecks",
   "license": "BSD-3-Clause",
-  "popularity": 10613,
+  "popularity": 10658,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8333,7 +8333,7 @@
   "website": "https://grocy.info/",
   "repository": "https://github.com/grocy/grocy",
   "license": "MIT",
-  "popularity": 9757,
+  "popularity": 9813,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8471,7 +8471,7 @@
   "website": "https://hedgedoc.org/",
   "repository": "https://github.com/hedgedoc/hedgedoc",
   "license": "AGPL-3.0",
-  "popularity": 7619,
+  "popularity": 7634,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8761,7 +8761,7 @@
   "website": "https://thelounge.chat/",
   "repository": "https://github.com/thelounge/thelounge",
   "license": "MIT",
-  "popularity": 6382,
+  "popularity": 6391,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -8898,7 +8898,7 @@
   "website": "https://docs.speedtest-tracker.dev/",
   "repository": "https://github.com/alexjustesen/speedtest-tracker",
   "license": "MIT",
-  "popularity": 6140,
+  "popularity": 6168,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9036,7 +9036,7 @@
   "website": "https://lidarr.audio/",
   "repository": "https://github.com/Lidarr/Lidarr",
   "license": "GPL-3.0",
-  "popularity": 5885,
+  "popularity": 5919,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9183,7 +9183,7 @@
   "website": "https://github.com/Yooooomi/your_spotify",
   "repository": "https://github.com/Yooooomi/your_spotify",
   "license": "MIT",
-  "popularity": 4655,
+  "popularity": 4663,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9334,7 +9334,7 @@
   "website": "https://lycheeorg.github.io/",
   "repository": "https://github.com/LycheeOrg/Lychee",
   "license": "MIT",
-  "popularity": 4348,
+  "popularity": 4347,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9476,7 +9476,7 @@
   "website": "https://openspeedtest.com/",
   "repository": "https://github.com/openspeedtest/Speed-Test",
   "license": "MIT",
-  "popularity": 3898,
+  "popularity": 3913,
   "source": [
    "linuxserver",
    "awesome-selfhosted"
@@ -9611,7 +9611,7 @@
   "website": "https://manyfold.app",
   "repository": "https://github.com/manyfold3d/manyfold",
   "license": "MIT",
-  "popularity": 2288,
+  "popularity": 2305,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
@@ -9752,7 +9752,7 @@
   "website": "https://xbackbone.app/",
   "repository": "https://github.com/SergiX44/XBackBone",
   "license": "AGPL-3.0",
-  "popularity": 1172,
+  "popularity": 1175,
   "source": [
    "linuxserver",
    "awesome-selfhosted"
@@ -9910,7 +9910,7 @@
   "website": "https://mylar.nerdfirehurricane.com/",
   "repository": "https://github.com/MylarComics/mylar3",
   "license": "GPL-3.0",
-  "popularity": 136,
+  "popularity": 140,
   "source": [
    "linuxserver",
    "awesome-selfhosted",
